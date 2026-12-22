@@ -1,0 +1,55 @@
+{
+ "date": "2027-01-03",
+ "theme": "Monday starts on Sunday",
+ "path": "Get in shape",
+ "stories": [
+  {
+   "slot": "WHY",
+   "hook": "Most people spend Sunday dreading Monday.",
+   "lines": [
+    "Sunday night.",
+    "No plan for the week.",
+    "Training? Maybe.",
+    "Food? We'll see.",
+    "Hope isn't a plan."
+   ],
+   "end": null
+  },
+  {
+   "slot": "FIX",
+   "hook": "Ten minutes on Sunday saves your whole week.",
+   "lines": [
+    "Pick your training days.",
+    "Plan three go to meals.",
+    "Set a step target.",
+    "Write it down.",
+    "Monday starts on Sunday."
+   ],
+   "end": null
+  },
+  {
+   "slot": "HOW",
+   "hook": "Get in shape is just one path.",
+   "lines": [
+    "FPT has three paths.",
+    "Get in shape.",
+    "Performance.",
+    "Compete: Hyrox and ATHX.",
+    "One system. One price. Built around you."
+   ],
+   "end": "consult"
+  },
+  {
+   "slot": "GOAL",
+   "hook": "Next Sunday, you'll already have a plan.",
+   "lines": [
+    "Week planned.",
+    "Sessions booked in.",
+    "A coach in your corner.",
+    "That's what being in shape actually feels like.",
+    "Which path is yours? Get in shape, Performance or Compete?"
+   ],
+   "end": "dm"
+  }
+ ]
+}

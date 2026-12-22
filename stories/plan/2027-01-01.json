@@ -1,0 +1,55 @@
+{
+ "date": "2027-01-01",
+ "theme": "Day one done right",
+ "path": "Get in shape",
+ "stories": [
+  {
+   "slot": "WHY",
+   "hook": "Today everyone starts. Not everyone keeps going.",
+   "lines": [
+    "Happy New Year.",
+    "Gyms are full today.",
+    "Plans are huge today.",
+    "Most won't last the month.",
+    "Not because they're weak. Because they started too big."
+   ],
+   "end": null
+  },
+  {
+   "slot": "FIX",
+   "hook": "Start smaller than you think.",
+   "lines": [
+    "Day one isn't about proving anything.",
+    "Leave the session wanting more.",
+    "Three sets. Good form. Done.",
+    "Sore for a week means you overdid it.",
+    "Win the habit first."
+   ],
+   "end": null
+  },
+  {
+   "slot": "HOW",
+   "hook": "This is what week one with FPT looks like.",
+   "lines": [
+    "Consultation done.",
+    "Programme built around your goal.",
+    "Demos for every exercise.",
+    "First check in at the end of the week.",
+    "Then we build."
+   ],
+   "end": "consult"
+  },
+  {
+   "slot": "GOAL",
+   "hook": "In week four, you'll thank yourself for day one.",
+   "lines": [
+    "Week one: learning the lifts.",
+    "Week two: it gets easier.",
+    "Week three: you crave it.",
+    "Week four: people notice.",
+    "What's made you quit before? Be honest."
+   ],
+   "end": "dm"
+  }
+ ]
+}

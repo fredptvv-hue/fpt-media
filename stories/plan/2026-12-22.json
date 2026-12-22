@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-22",
+ "theme": "Christmas week doesn't have to wipe you out",
+ "path": "Get in shape",
+ "stories": [
+  {
+   "slot": "WHY",
+   "hook": "Christmas week is when most people quietly give up.",
+   "lines": [
+    "Diary full.",
+    "Parties every night.",
+    "Training gets pushed to January.",
+    "Then January feels like starting from scratch.",
+    "It doesn't have to."
+   ],
+   "end": null
+  },
+  {
+   "slot": "FIX",
+   "hook": "Maintenance is a win in December.",
+   "lines": [
+    "Myth: if you can't go all in, don't bother.",
+    "Truth: keeping what you've built is progress.",
+    "Two short sessions this week.",
+    "Keep your steps up.",
+    "Hold the line. Build in January."
+   ],
+   "end": null
+  },
+  {
+   "slot": "HOW",
+   "hook": "A plan that knows it's Christmas.",
+   "lines": [
+    "FPT online coaching.",
+    "Your programme, built around your actual week.",
+    "Busy week? Shorter sessions, same goal.",
+    "Weekly check ins keep you on track.",
+    "£100 a month. Everything included."
+   ],
+   "end": "consult"
+  },
+  {
+   "slot": "GOAL",
+   "hook": "Imagine finishing December stronger than you started it.",
+   "lines": [
+    "No guilt in January.",
+    "No starting from zero.",
+    "Just picking up where you left off.",
+    "That's being in shape all year.",
+    "What normally knocks you off track at Christmas?"
+   ],
+   "end": "dm"
+  }
+ ]
+}

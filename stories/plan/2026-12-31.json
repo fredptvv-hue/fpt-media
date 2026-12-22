@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-31",
+ "theme": "Resolutions vs systems",
+ "path": "Get in shape",
+ "stories": [
+  {
+   "slot": "WHY",
+   "hook": "Most resolutions are dead by February. Here's why.",
+   "lines": [
+    "A big promise on the 31st.",
+    "All in on the 1st.",
+    "Burnt out by the 20th.",
+    "Gone by February.",
+    "A resolution is a wish, not a plan."
+   ],
+   "end": null
+  },
+  {
+   "slot": "FIX",
+   "hook": "Don't set a resolution. Build a system.",
+   "lines": [
+    "Goals tell you where you're going.",
+    "Systems get you there.",
+    "Set your training days.",
+    "Build your meals around protein.",
+    "Small things done daily win the year."
+   ],
+   "end": null
+  },
+  {
+   "slot": "HOW",
+   "hook": "Your system, already built.",
+   "lines": [
+    "FPT is one coaching system.",
+    "Programme. Nutrition. Roadmap. Cardio. Tracker.",
+    "Built for you before you start.",
+    "Checked and adjusted every week.",
+    "£100 a month. Everything included."
+   ],
+   "end": "consult"
+  },
+  {
+   "slot": "GOAL",
+   "hook": "This time next year, who do you want to be?",
+   "lines": [
+    "31 December 2027.",
+    "Looking back on the year.",
+    "Stronger. Fitter. In shape.",
+    "Because you had a system.",
+    "What's your one goal for 2027?"
+   ],
+   "end": "dm"
+  }
+ ]
+}

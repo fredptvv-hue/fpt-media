@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-25",
+ "theme": "Christmas Day, kept light",
+ "path": "Get in shape",
+ "stories": [
+  {
+   "slot": "WHY",
+   "hook": "Merry Christmas. Today's not a training day.",
+   "lines": [
+    "Merry Christmas.",
+    "Today is for the people around you.",
+    "Not for counting anything.",
+    "Rest is part of the plan.",
+    "Enjoy it properly."
+   ],
+   "end": null
+  },
+  {
+   "slot": "FIX",
+   "hook": "The best training today? A walk.",
+   "lines": [
+    "After dinner.",
+    "Get everyone outside.",
+    "Twenty minutes.",
+    "Better digestion. Better mood.",
+    "That's today's session done."
+   ],
+   "end": null
+  },
+  {
+   "slot": "HOW",
+   "hook": "When you're ready, the plan is too.",
+   "lines": [
+    "No pressure today.",
+    "But when you're ready to start,",
+    "your programme, nutrition and roadmap are waiting.",
+    "One system. £100 a month. Everything included."
+   ],
+   "end": "consult"
+  },
+  {
+   "slot": "GOAL",
+   "hook": "Next Christmas, you'll feel different.",
+   "lines": [
+    "Christmas 2027.",
+    "Same table.",
+    "Different you.",
+    "Stronger, fitter, more confident.",
+    "How do you want to feel next Christmas?"
+   ],
+   "end": "dm"
+  }
+ ]
+}

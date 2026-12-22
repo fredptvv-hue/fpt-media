@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-23",
+ "theme": "The 20 minute session",
+ "path": "Get in shape",
+ "stories": [
+  {
+   "slot": "WHY",
+   "hook": "\"I've got no time\" is the most honest thing people say in December.",
+   "lines": [
+    "Wrapping. Travelling. Hosting.",
+    "An hour in the gym? Not happening.",
+    "So nothing happens.",
+    "All or nothing usually ends up as nothing.",
+    "There's a middle ground."
+   ],
+   "end": null
+  },
+  {
+   "slot": "FIX",
+   "hook": "Twenty minutes is enough to keep your fitness.",
+   "lines": [
+    "Pick three moves.",
+    "A squat, a push, a pull.",
+    "40 seconds work, 20 seconds rest.",
+    "Four rounds.",
+    "Done before the kettle's gone cold."
+   ],
+   "end": null
+  },
+  {
+   "slot": "HOW",
+   "hook": "Every session demoed and built for your kit.",
+   "lines": [
+    "No gym this week? No problem.",
+    "FPT programmes are built around the kit you've got.",
+    "Video demos for every exercise.",
+    "Form checks on your clips.",
+    "One system. £100 a month."
+   ],
+   "end": "consult"
+  },
+  {
+   "slot": "GOAL",
+   "hook": "Fitness that travels with you.",
+   "lines": [
+    "At home. Away. On holiday.",
+    "Your plan comes with you.",
+    "No excuses needed.",
+    "Just twenty minutes.",
+    "Where will you be training over Christmas?"
+   ],
+   "end": "dm"
+  }
+ ]
+}

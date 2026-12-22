@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-30",
+ "theme": "The scale isn't the scoreboard",
+ "path": "Get in shape",
+ "stories": [
+  {
+   "slot": "WHY",
+   "hook": "You've been judging your progress on the wrong number.",
+   "lines": [
+    "Weigh in on Monday.",
+    "Up a bit.",
+    "Mood gone. Week gone.",
+    "One number running your whole week.",
+    "That's not how bodies change."
+   ],
+   "end": null
+  },
+  {
+   "slot": "FIX",
+   "hook": "Strength is the progress marker nobody tracks.",
+   "lines": [
+    "Myth: if the scale goes down, it's working.",
+    "Truth: stronger lifts mean you're changing.",
+    "Track your main lifts every week.",
+    "Add a rep or a little weight.",
+    "The body follows the strength."
+   ],
+   "end": null
+  },
+  {
+   "slot": "HOW",
+   "hook": "Everything tracked. Nothing guessed.",
+   "lines": [
+    "Inside the FPT coaching system.",
+    "A daily tracker for steps, sleep and food.",
+    "Your lifts logged session by session.",
+    "A roadmap so you know what's next.",
+    "Form checks on your videos."
+   ],
+   "end": "consult"
+  },
+  {
+   "slot": "GOAL",
+   "hook": "Picture your clothes fitting differently, whatever the scale says.",
+   "lines": [
+    "Same scale.",
+    "Different body.",
+    "Lifting more than you ever have.",
+    "Feeling it before you see it.",
+    "What would you love to lift this year?"
+   ],
+   "end": "dm"
+  }
+ ]
+}

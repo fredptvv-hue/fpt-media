@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-29",
+ "theme": "Busy isn't the problem",
+ "path": "Get in shape",
+ "stories": [
+  {
+   "slot": "WHY",
+   "hook": "You're not lazy. You're running with no plan.",
+   "lines": [
+    "Work. Life. Everyone else first.",
+    "Training gets whatever time is left.",
+    "There's never any left.",
+    "It's not motivation you're missing.",
+    "It's structure."
+   ],
+   "end": null
+  },
+  {
+   "slot": "FIX",
+   "hook": "Three sessions a week beats five you never do.",
+   "lines": [
+    "Most plans fall apart by day four.",
+    "Because they're built for someone with free time.",
+    "Pick three days you can actually protect.",
+    "Put them in the calendar like a meeting.",
+    "Consistency beats volume. Every time."
+   ],
+   "end": null
+  },
+  {
+   "slot": "HOW",
+   "hook": "I plan it. You turn up.",
+   "lines": [
+    "How FPT works.",
+    "You tell me your week.",
+    "I build the sessions around it.",
+    "Weekly check ins with written feedback.",
+    "WhatsApp support when life gets in the way."
+   ],
+   "end": "consult"
+  },
+  {
+   "slot": "GOAL",
+   "hook": "Training that fits your life, not the other way round.",
+   "lines": [
+    "Three sessions booked in.",
+    "Three sessions done.",
+    "No guilt. No guessing.",
+    "Just progress you can see.",
+    "How many days a week could you really train?"
+   ],
+   "end": "dm"
+  }
+ ]
+}

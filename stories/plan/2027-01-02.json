@@ -1,0 +1,55 @@
+{
+ "date": "2027-01-02",
+ "theme": "Weekends undo weekdays",
+ "path": "Get in shape",
+ "stories": [
+  {
+   "slot": "WHY",
+   "hook": "Good all week. Then the weekend happens.",
+   "lines": [
+    "Monday to Friday, on it.",
+    "Saturday, plans.",
+    "Sunday, takeaway.",
+    "Monday, start again.",
+    "Sound familiar?"
+   ],
+   "end": null
+  },
+  {
+   "slot": "FIX",
+   "hook": "You don't need a perfect weekend. Just an anchor.",
+   "lines": [
+    "One walk.",
+    "One proper meal with protein.",
+    "One short session if you can.",
+    "That's enough to keep the week alive.",
+    "Anchor it. Don't abandon it."
+   ],
+   "end": null
+  },
+  {
+   "slot": "HOW",
+   "hook": "Support doesn't clock off on Friday.",
+   "lines": [
+    "FPT coaching includes WhatsApp support.",
+    "Night out planned? We plan around it.",
+    "Missed a session? We adjust.",
+    "Your plan bends. It doesn't break.",
+    "£100 a month. Everything included."
+   ],
+   "end": "consult"
+  },
+  {
+   "slot": "GOAL",
+   "hook": "A life where one weekend doesn't cost you a week.",
+   "lines": [
+    "Enjoy the weekend.",
+    "Back on it Monday.",
+    "No starting over.",
+    "Just carrying on.",
+    "What's your hardest day to stay on track?"
+   ],
+   "end": "dm"
+  }
+ ]
+}

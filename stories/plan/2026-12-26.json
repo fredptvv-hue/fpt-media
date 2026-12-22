@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-26",
+ "theme": "Boxing Day, get moving again",
+ "path": "Get in shape",
+ "stories": [
+  {
+   "slot": "WHY",
+   "hook": "Boxing Day sofa mode. We've all been there.",
+   "lines": [
+    "Leftovers.",
+    "Films.",
+    "Not moving for 48 hours.",
+    "Then Monday feels impossible.",
+    "Getting back is easier than you think."
+   ],
+   "end": null
+  },
+  {
+   "slot": "FIX",
+   "hook": "Your first session back should feel easy.",
+   "lines": [
+    "Don't punish yourself for Christmas.",
+    "Go lighter than usual.",
+    "Move well. Break a sweat.",
+    "Leave feeling better than when you arrived.",
+    "Momentum beats intensity."
+   ],
+   "end": null
+  },
+  {
+   "slot": "HOW",
+   "hook": "Coming back is built into the plan.",
+   "lines": [
+    "FPT programmes plan for time off.",
+    "A return week eases you back in.",
+    "Then a roadmap that builds from there.",
+    "Written feedback every week.",
+    "£100 a month. Everything included."
+   ],
+   "end": "consult"
+  },
+  {
+   "slot": "GOAL",
+   "hook": "Imagine never having to restart again.",
+   "lines": [
+    "Christmas off.",
+    "Back on the 27th.",
+    "No drama.",
+    "No starting over.",
+    "Back training this week or waiting for January?"
+   ],
+   "end": "dm"
+  }
+ ]
+}

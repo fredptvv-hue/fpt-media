@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-27",
+ "theme": "Don't wait for the 1st",
+ "path": "Get in shape",
+ "stories": [
+  {
+   "slot": "WHY",
+   "hook": "The countdown to January has started.",
+   "lines": [
+    "Christmas is done.",
+    "Everyone's planning a \"new me\".",
+    "Starting next Monday. Maybe.",
+    "You don't have to wait.",
+    "Tomorrow works just as well."
+   ],
+   "end": null
+  },
+  {
+   "slot": "FIX",
+   "hook": "Set a goal for the next five weeks, not the whole year.",
+   "lines": [
+    "A year is too far away to feel.",
+    "Five weeks is close enough to chase.",
+    "Pick one thing to improve.",
+    "Train for it three times a week.",
+    "Check in with yourself every Sunday."
+   ],
+   "end": null
+  },
+  {
+   "slot": "HOW",
+   "hook": "Start before everyone else does.",
+   "lines": [
+    "FPT consultations are open.",
+    "Fill yours in online today.",
+    "Your plan built and ready.",
+    "Train from Monday, not the 1st.",
+    "£100 a month. Everything included."
+   ],
+   "end": "consult"
+  },
+  {
+   "slot": "GOAL",
+   "hook": "Be a week ahead when January arrives.",
+   "lines": [
+    "Monday: first session.",
+    "Friday: three done.",
+    "1 January: already moving.",
+    "Everyone else is just starting.",
+    "Waiting for January or starting tomorrow?"
+   ],
+   "end": "dm"
+  }
+ ]
+}

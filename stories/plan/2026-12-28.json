@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-28",
+ "theme": "The week nobody counts",
+ "path": "Get in shape",
+ "stories": [
+  {
+   "slot": "WHY",
+   "hook": "The week nobody counts is the week that decides January.",
+   "lines": [
+    "Christmas is done.",
+    "January hasn't started.",
+    "Most people wait for the 1st.",
+    "Then start from zero with everyone else.",
+    "Waiting is a decision too."
+   ],
+   "end": null
+  },
+  {
+   "slot": "FIX",
+   "hook": "You don't need a fresh start. You need a first session.",
+   "lines": [
+    "Myth: start on the 1st or not at all.",
+    "Truth: your body doesn't know the date.",
+    "Two full body sessions this week.",
+    "30 minutes each.",
+    "That's your head start."
+   ],
+   "end": null
+  },
+  {
+   "slot": "HOW",
+   "hook": "One system. Built around your week, not a perfect one.",
+   "lines": [
+    "FPT online coaching.",
+    "Your programme, built around your goal, kit and week.",
+    "Video demos for every lift.",
+    "Nutrition, cardio and a daily tracker in one place.",
+    "£100 a month. Everything included."
+   ],
+   "end": "consult"
+  },
+  {
+   "slot": "GOAL",
+   "hook": "Imagine starting January already moving.",
+   "lines": [
+    "1 January.",
+    "Everyone else is on day one.",
+    "You're on week two.",
+    "Habit already built.",
+    "What's stopping you starting this week?"
+   ],
+   "end": "dm"
+  }
+ ]
+}

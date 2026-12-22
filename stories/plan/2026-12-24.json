@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-24",
+ "theme": "Christmas Eve, no guilt",
+ "path": "Get in shape",
+ "stories": [
+  {
+   "slot": "WHY",
+   "hook": "Christmas Eve guilt is real. It shouldn't be.",
+   "lines": [
+    "Mince pies.",
+    "A few drinks.",
+    "And that voice saying you've blown it.",
+    "One day never undid anyone's progress.",
+    "Guilt does more damage than food."
+   ],
+   "end": null
+  },
+  {
+   "slot": "FIX",
+   "hook": "One meal doesn't matter. The pattern does.",
+   "lines": [
+    "Myth: one big day ruins everything.",
+    "Truth: progress is built over weeks, not days.",
+    "Enjoy the food.",
+    "Get a walk in.",
+    "Back to your routine on the 27th."
+   ],
+   "end": null
+  },
+  {
+   "slot": "HOW",
+   "hook": "Coaching that plans for real life.",
+   "lines": [
+    "FPT isn't a diet.",
+    "Nutrition built around how you actually live.",
+    "Christmas included.",
+    "Adjusted at every weekly check in.",
+    "£100 a month. Everything included."
+   ],
+   "end": "consult"
+  },
+  {
+   "slot": "GOAL",
+   "hook": "A Christmas where you enjoy every bit of it.",
+   "lines": [
+    "Eat the dinner.",
+    "Enjoy the people.",
+    "No guilt after.",
+    "Because you know your plan works.",
+    "What's your favourite Christmas food?"
+   ],
+   "end": "dm"
+  }
+ ]
+}
