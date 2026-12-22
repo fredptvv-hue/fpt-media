@@ -50,3 +50,6 @@ WHY Stories from 23 Dec to 3 Jan (not 25 Dec) are already rendered in stories/da
 Good unused clips of Fred alone, no gym name in shot: IMG_5761 (barbell curl), IMG_5765 (tricep pushdown), IMG_5730 (calf raise), IMG_5741 (cable tricep), IMG_5857 (curl).
 Many others show the gym name (GPN, Fitness Project) or other people. Crop or mask the name, and don't use clips where someone else is the subject.
 To add footage: put a trimmed clip in a local folder, set FPT_CLIPS to it, and give the Story "clip":{"src","cuts":[[start,x,y,width] per scene],"mask","speed","bright"} with scenes of top, box and an optional sub. Coordinates are in 1080x1920.
+
+## If a push is refused
+Call add_repo (owner fredptvv-hue, repo fpt-media, access push), then push again. Each new session may need this once.
