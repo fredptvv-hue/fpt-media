@@ -5,34 +5,32 @@
  "stories": [
   {
    "slot": "WHY",
+   "clip": {
+    "src": "d24.mp4",
+    "cuts": [
+     [
+      0,
+      0,
+      0,
+      1080
+     ],
+     [
+      5,
+      60,
+      120,
+      960
+     ]
+    ]
+   },
    "scenes": [
     {
      "top": "WANT TO",
-     "box": "GET IN SHAPE?",
-     "screen": {
-      "t": "pick",
-      "title": "Where most people start",
-      "tag": "",
-      "items": [
-       "More cardio",
-       "Eat less",
-       "Sweat more"
-      ]
-     }
+     "box": "GET IN SHAPE?"
     },
     {
      "top": "START WITH",
      "box": "STRENGTH",
-     "screen": {
-      "t": "list",
-      "title": "What it gives you",
-      "tag": "The base",
-      "items": [
-       "Muscle to build your shape",
-       "Joints that can take the work",
-       "Power for everything else"
-      ]
-     }
+     "sub": "Build the base.<br>The shape follows."
     }
    ],
    "end": {

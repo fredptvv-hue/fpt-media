@@ -5,24 +5,32 @@
  "stories": [
   {
    "slot": "WHY",
+   "clip": {
+    "src": "d28.mp4",
+    "cuts": [
+     [
+      0.5,
+      120,
+      250,
+      700
+     ],
+     [
+      5,
+      120,
+      260,
+      660
+     ]
+    ]
+   },
    "scenes": [
     {
-     "top": "GOALS NEED",
-     "box": "A PROGRAMME",
-     "screen": {
-      "t": "vs",
-      "title": "2027",
-      "tag": "",
-      "a": [
-       "A goal",
-       "I want to get fit."
-      ],
-      "b": [
-       "A programme",
-       "What to do on Monday.",
-       "And why it's there."
-      ]
-     }
+     "top": "GOALS",
+     "box": "NEED A PROGRAMME"
+    },
+    {
+     "top": "KNOW WHAT",
+     "box": "MONDAY LOOKS LIKE",
+     "sub": "And why it's there."
     }
    ],
    "end": {

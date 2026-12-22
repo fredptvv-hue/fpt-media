@@ -5,38 +5,40 @@
  "stories": [
   {
    "slot": "WHY",
+   "clip": {
+    "src": "d26.mp4",
+    "cuts": [
+     [
+      5.3,
+      90,
+      300,
+      680
+     ],
+     [
+      7.4,
+      150,
+      330,
+      620
+     ]
+    ],
+    "speed": 0.75,
+    "bright": 0.04,
+    "mask": [
+     660,
+     850,
+     135,
+     150
+    ]
+   },
    "scenes": [
     {
      "top": "STRONG BUT",
-     "box": "OUT OF BREATH?",
-     "screen": {
-      "t": "pick",
-      "title": "Sound like you?",
-      "tag": "",
-      "items": [
-       "Big lifts, no engine",
-       "Gassed after one round",
-       "Legs go before the end"
-      ]
-     }
+     "box": "OUT OF BREATH?"
     },
     {
      "top": "STRENGTH NEEDS",
      "box": "AN ENGINE",
-     "screen": {
-      "t": "vs",
-      "title": "Two halves",
-      "tag": "",
-      "a": [
-       "Strength only",
-       "Good for one rep."
-      ],
-      "b": [
-       "Strength and conditioning",
-       "Good for one rep.",
-       "And the last round."
-      ]
-     }
+     "sub": "That's the conditioning<br>in S&C."
     }
    ],
    "end": {

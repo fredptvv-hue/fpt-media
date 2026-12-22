@@ -5,20 +5,33 @@
  "stories": [
   {
    "slot": "WHY",
+   "clip": {
+    "src": "j02.mp4",
+    "cuts": [
+     [
+      0.2,
+      60,
+      330,
+      780
+     ],
+     [
+      5,
+      110,
+      430,
+      660
+     ]
+    ],
+    "bright": 0.07
+   },
    "scenes": [
     {
-     "top": "TIGHT ISN'T",
-     "box": "JUST TIGHT",
-     "screen": {
-      "t": "list",
-      "title": "It can cost you",
-      "tag": "Movement",
-      "items": [
-       "Depth in your squat",
-       "Power off the floor",
-       "Reach overhead"
-      ]
-     }
+     "top": "MOVE",
+     "box": "WELL"
+    },
+    {
+     "top": "STRONG STARTS",
+     "box": "IN THE MIDDLE",
+     "sub": "A solid core carries<br>every big lift."
     }
    ],
    "end": {

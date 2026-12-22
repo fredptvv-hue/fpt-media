@@ -10,6 +10,10 @@ for s in plan["stories"]:
     n=s["slot"].lower(); txt=json.dumps({k:v for k,v in s.items() if k!="file"},ensure_ascii=False)
     if re.search(r"[\u2013\u2014]| - |\bno fluff\b",txt,re.I): sys.exit(f"{date} {n}: dash or banned phrase")
     if "scenes" not in s: sys.exit(f"{date} {n}: old plain text format. Write it with scenes, see tools/STORIES.md")
+    if s.get("clip") and not os.path.isdir(os.environ.get("FPT_CLIPS","")):
+        f=f"{root}/stories/daily/{date}/{n}.mp4"
+        if not os.path.exists(f): sys.exit(f"{date} {n}: uses gym footage but isn't rendered yet")
+        subprocess.run(["ffmpeg","-v","error","-y","-i",f,"-vf","fps=1/3,scale=360:-1,tile=4x1","-frames:v","1",f"{sh}/{date}-{n}.png"],check=True); print(f"{date} {n}: already rendered from gym footage, kept"); continue
     d=tempfile.mkdtemp(); j=f"{d}/s.json"; open(j,"w").write(json.dumps(s))
     subprocess.run(["node",js,j,f"{d}/p","x"],check=True,env={**os.environ,"PREVIEW":"1"})
     subprocess.run(["ffmpeg","-v","error","-y","-pattern_type","glob","-i",f"{d}/p_*.png","-vf","scale=360:-1,tile=4x1","-frames:v","1",f"{sh}/{date}-{n}.png"],check=True)

@@ -5,29 +5,32 @@
  "stories": [
   {
    "slot": "WHY",
+   "clip": {
+    "src": "j03.mp4",
+    "cuts": [
+     [
+      0.5,
+      295,
+      520,
+      680
+     ],
+     [
+      5,
+      310,
+      560,
+      620
+     ]
+    ]
+   },
    "scenes": [
     {
      "top": "ONE SESSION",
-     "box": "WON'T DO IT",
-     "screen": {
-      "t": "bars",
-      "title": "Sessions done",
-      "tag": "Example",
-      "labels": [
-       "Wk 1",
-       "Wk 4",
-       "Wk 8",
-       "Wk 12"
-      ],
-      "vals": [
-       3,
-       12,
-       24,
-       36
-      ],
-      "from": 0,
-      "note": "Three a week adds up."
-     }
+     "box": "WON'T DO IT"
+    },
+    {
+     "top": "STACK THEM",
+     "box": "REP BY REP",
+     "sub": "Three a week is<br>36 in 12 weeks."
     }
    ],
    "end": {

@@ -5,39 +5,32 @@
  "stories": [
   {
    "slot": "WHY",
+   "clip": {
+    "src": "d23.mp4",
+    "cuts": [
+     [
+      0,
+      0,
+      380,
+      760
+     ],
+     [
+      2.9,
+      20,
+      470,
+      680
+     ]
+    ]
+   },
    "scenes": [
     {
-     "top": "RANDOM",
-     "box": "WORKOUTS",
-     "screen": {
-      "t": "list",
-      "title": "This week",
-      "tag": "No plan",
-      "items": [
-       "Whatever's free",
-       "A bit of everything",
-       "Something off Instagram"
-      ]
-     }
+     "top": "ANYONE CAN",
+     "box": "WORK OUT"
     },
     {
      "top": "ATHLETES",
-     "box": "DON'T DO RANDOM",
-     "screen": {
-      "t": "vs",
-      "title": "The difference",
-      "tag": "",
-      "a": [
-       "Working out",
-       "Tired today.",
-       "Same place next month."
-      ],
-      "b": [
-       "Training",
-       "Every session has a job.",
-       "It all builds to something."
-      ]
-     }
+     "box": "TRAIN WITH A PLAN",
+     "sub": "Every session has a job."
     }
    ],
    "end": {

@@ -5,20 +5,32 @@
  "stories": [
   {
    "slot": "WHY",
+   "clip": {
+    "src": "d29.mp4",
+    "cuts": [
+     [
+      0,
+      0,
+      0,
+      1080
+     ],
+     [
+      4,
+      180,
+      200,
+      880
+     ]
+    ]
+   },
    "scenes": [
     {
      "top": "TRAINING HARD",
-     "box": "EATING LIGHT?",
-     "screen": {
-      "t": "list",
-      "title": "What happens",
-      "tag": "",
-      "items": [
-       "Sessions feel flat",
-       "Lifts stop moving",
-       "You recover slower"
-      ]
-     }
+     "box": "EATING LIGHT?"
+    },
+    {
+     "top": "FLAT SESSIONS",
+     "box": "START THERE",
+     "sub": "Lifts stall.<br>Recovery slows."
     }
    ],
    "end": {

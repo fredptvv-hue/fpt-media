@@ -27,7 +27,7 @@ h2{font:700 60px/1.05 C;text-transform:uppercase;margin:34px 0 26px}
 .ms{max-width:86%;border-radius:28px;padding:22px 26px;font:500 33px/1.4 P;margin-bottom:24px;background:#1d1d1e}.ms.me{margin-left:auto;background:#fff;color:#0b0b0b}
 #end{position:absolute;inset:0;text-align:center}#end>*{position:absolute;left:60px;right:60px}
 #end .li{font:700 56px/1.2 P;text-align:left;left:110px;right:80px}#end .li span{display:inline-grid;place-items:center;width:78px;height:78px;border-radius:50%;background:#fff;color:#0b0b0b;font-size:44px;margin-right:26px}
-</style><body><div id=bg></div><div id=sw></div><div id=hs></div><div id=pw><div id=ph><div id=sc></div></div></div><div id=end></div>
+</style><body><div id=bg></div><div id=sw></div><img id=ft style='position:absolute;inset:0;width:1080px;height:1920px;display:none'><div id=fg style='position:absolute;inset:0;display:none;background:linear-gradient(#000b,#0006 26%,#0000 44%,#0000 64%,#000a)'></div><div id=hs></div><div id=pw><div id=ph><div id=sc></div></div></div><div id=end></div>
 <script>
 const q=(h,c)=>{const e=document.createElement('div');if(c)e.className=c;e.innerHTML=h;return e},c1=x=>Math.min(1,Math.max(0,x)),eo=x=>1-(1-c1(x))**3,bk=x=>{x=c1(x)-1;return 1+2.2*x*x*x+1.2*x*x};
 const TK='<svg viewBox="0 0 24 24" fill=none stroke=#0a0a0a stroke-width=4><path d="M4 12l6 6L20 6"/></svg>',logo='<img src="logo.png">';
@@ -44,8 +44,8 @@ big(s,w){const e=w.appendChild(q(`<b></b><p>${s.sub}</p>`,'big')),m=/^(\D*)([\d.
 chat(s,w){const rs=s.msgs.map(m=>w.appendChild(q(m[1],'ms'+(m[0]=='fred'?' me':''))));return t=>rs.forEach((r,i)=>pop(r,t-.3-i*.65))}};
 const fit=(e,m)=>{let z=parseFloat(getComputedStyle(e).fontSize);while(e.offsetWidth>m&&z>40){z-=2;e.style.fontSize=z+'px'}};
 function head(p,a,b,y){const h=p.appendChild(q(`<div>${a}</div><br><div class=b>${b}</div>`,'hd'));if(y)h.style.top=y+'px';h.children[0].style.fontSize='104px';h.children[2].style.fontSize='108px';fit(h.children[0],940);fit(h.children[2],950);return t=>{const x=h.children[0],z=h.children[2];pop(x,t,40);const p=eo((t-.28)/.3);z.style.opacity=p;z.style.transform=`scale(${1.2-.2*p})`}}
-window.init=async s=>{S=s;N=s.scenes.length;await document.fonts.load('700 50px P');await document.fonts.load('500 50px P');await document.fonts.load('700 50px C');
- s.scenes.forEach((c,i)=>{const w=q(`<div class=nav>${logo}FPT<i>${c.screen.tag||''}</i></div>${c.screen.title?`<h2>${c.screen.title}</h2>`:'<div style="height:34px"></div>'}`,'s');sc.append(w);const h=q('');hs.append(h);scr.push([w,B[c.screen.t](c.screen,w)]);hds.push([h,head(h,c.top,c.box)]);
+window.init=async s=>{S=s;window.F=!!s.clip;if(F){ft.style.display=fg.style.display='';pw.style.display=sw.style.display='none'}N=s.scenes.length;await document.fonts.load('700 50px P');await document.fonts.load('500 50px P');await document.fonts.load('700 50px C');
+ s.scenes.forEach((c,i)=>{if(F){const h=q('');hs.append(h);const g=head(h,c.top,c.box),u=c.sub?h.appendChild(q(c.sub)):0;if(u)u.style.cssText='position:absolute;left:60px;right:60px;top:1440px;text-align:center;font:700 60px/1.3 P;text-shadow:0 4px 18px #000';hds.push([h,t=>{g(t);if(u)pop(u,t-.75)}]);return}const w=q(`<div class=nav>${logo}FPT<i>${c.screen.tag||''}</i></div>${c.screen.title?`<h2>${c.screen.title}</h2>`:'<div style="height:34px"></div>'}`,'s');sc.append(w);const h=q('');hs.append(h);scr.push([w,B[c.screen.t](c.screen,w)]);hds.push([h,head(h,c.top,c.box)]);
   const last=w.lastElementChild;const over=last.className!='big'&&last.offsetTop+last.offsetHeight>w.offsetHeight-14;if(over)throw Error('Screen too tall: '+c.top+' '+c.box)});
  const e=s.end,E=[];const add=(h,y,st,d)=>{const x=end.appendChild(q(h));x.style.cssText=`top:${y}px;${st}`;E.push(t=>pop(x,t-d,30))};
  const top=e.t=='consult'?['START YOUR','CONSULTATION']:[e.top,e.box],Y=e.t=='tip'?430:620;
@@ -57,7 +57,7 @@ window.init=async s=>{S=s;N=s.scenes.length;await document.fonts.load('700 50px 
  if(e.t=='line'){add(e.sub||'Online strength and<br>conditioning coaching',y,'font:700 56px/1.35 P',.6);y+=200}
  add('<div style="width:300px;height:2px;background:#777;margin:0 auto 30px"></div>FPT',y+10,'font:700 60px P',.9);add("Fredd's Personal Training<br>@fredd_pt",y+140,'font:500 36px/1.45 P;color:#bdbdbd',1);
  if(y+260>1640)throw Error('End card too tall');window.E=E;return N*SD+(e.t=='tip'?ED+1:ED)};
-window.draw=t=>{const T=N*SD,i=Math.min(N-1,Math.floor(t/SD)),l=t-i*SD,en=t>=T;sw.style.transform=`translateX(${((t*150)%1900)-420}px) rotate(18deg)`;
+window.draw=async(t,im)=>{const T=N*SD;if(F&&im){ft.src=im;await ft.decode();const e=eo((t-T)/.4);ft.style.filter=t>=T?`blur(${14*e}px) brightness(${1-.72*e})`:'';ft.style.transform=t>=T?`scale(${1+.05*e})`:`scale(${1+.035*((t%SD)/SD)+.03*Math.exp(-(t%SD)*9)*(t>SD)})`}const i=Math.min(N-1,Math.floor(t/SD)),l=t-i*SD,en=t>=T;sw.style.transform=`translateX(${((t*150)%1900)-420}px) rotate(18deg)`;
  scr.forEach(([w,f],j)=>{w.style.visibility=j==i||(j==i-1&&l<.4)?'visible':'hidden';w.style.transform=`translateY(${j==i&&i?(1-eo(l/.4))*100:0}%)`;w.style.zIndex=j;if(j==i)f(en?SD:l)});
  hds.forEach(([h,f],j)=>{h.style.display=j==i&&!en?'':'none';if(j==i){f(l);h.style.opacity=1-c1((l-SD+.15)/.15)}});
  const u=eo(t/.7),o=en?eo((t-T)/.35):0;pw.style.opacity=1-o;pw.style.transform=`translateY(${(1-u)*900+o*120}px)`;ph.style.transform=`rotateY(${Math.sin(t*.8)*7}deg) rotateX(${Math.cos(t*.65)*2.5}deg) scale(${1+.018*Math.exp(-l*7)*(i>0)})`;

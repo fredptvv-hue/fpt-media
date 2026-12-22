@@ -32,3 +32,21 @@ If there is no unused clip, don't fall back on an old one: use animation or ask 
 | --- | --- |
 | a7eaf6a7-c8e1-435a-ac0e-27859014d8d0.mp4 (burpees, yellow top, Google Drive) | 21 Dec "Train like an athlete", 22 Dec "Athletes train" |
 | 3D barbell loading animation (tools/barbell) | 22 Dec "Everyone starts with the bar" |
+| IMG_7319.mov (split jerk) | 23 Dec WHY |
+| b3ccdf45fb3341ffa7da4c0102d61828.mov (heavy squat) | 24 Dec WHY |
+| 58F2E942-BAC1-4E38-86C0-F32B72DD85ED.mov (hoodie on the bike) | 26 Dec WHY |
+| copy_3BFF0BA8-A581-4384-87D1-A02967115D0E.mov (clean and jerk) | 27 Dec WHY |
+| IMG_9519.mov (dumbbell snatch) | 28 Dec WHY |
+| IMG_5759.mov (dumbbell bench) | 29 Dec WHY |
+| IMG_6121.mov (sandbag squat) | 30 Dec WHY |
+| IMG_5748.mov (hoodie, plank rows) | 31 Dec WHY |
+| IMG_6173.mov (press ups on plates) | 1 Jan WHY |
+| 8751b4a765e44f0e85ccc4126de3f016.mov (ab rollout) | 2 Jan WHY |
+| 24d14b1590da447eb91f9715d72eb791.mov (wall balls) | 3 Jan WHY |
+
+## Gym footage library
+102 clips on Fred's Mac in /Users/frederickamankwa/Downloads/FPT, only reachable when the Mac is on. Raw clips never go in this repo (it's public), only finished Stories.
+WHY Stories from 23 Dec to 3 Jan (not 25 Dec) are already rendered in stories/daily/<date>/why.mp4. render_day.py keeps them and makes the other three.
+Good unused clips of Fred alone, no gym name in shot: IMG_5761 (barbell curl), IMG_5765 (tricep pushdown), IMG_5730 (calf raise), IMG_5741 (cable tricep), IMG_5857 (curl).
+Many others show the gym name (GPN, Fitness Project) or other people. Crop or mask the name, and don't use clips where someone else is the subject.
+To add footage: put a trimmed clip in a local folder, set FPT_CLIPS to it, and give the Story "clip":{"src","cuts":[[start,x,y,width] per scene],"mask","speed","bright"} with scenes of top, box and an optional sub. Coordinates are in 1080x1920.

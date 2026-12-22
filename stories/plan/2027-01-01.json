@@ -5,20 +5,47 @@
  "stories": [
   {
    "slot": "WHY",
+   "clip": {
+    "src": "j01.mp4",
+    "cuts": [
+     [
+      0,
+      0,
+      0,
+      1080
+     ],
+     [
+      4,
+      0,
+      120,
+      900
+     ]
+    ],
+    "bright": 0.03,
+    "mask": [
+     [
+      300,
+      1,
+      700,
+      215
+     ],
+     [
+      50,
+      200,
+      150,
+      230
+     ]
+    ]
+   },
    "scenes": [
     {
      "top": "YOU DON'T NEED",
-     "box": "TO BE AN ATHLETE",
-     "screen": {
-      "t": "list",
-      "title": "You just need to",
-      "tag": "Day 1",
-      "items": [
-       "Turn up",
-       "Have a plan",
-       "Do the work"
-      ]
-     }
+     "box": "TO BE AN ATHLETE"
+    },
+    {
+     "top": "YOU JUST NEED",
+     "box": "TO START",
+     "sub": "Turn up. Have a plan.<br>Do the work."
     }
    ],
    "end": {

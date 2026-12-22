@@ -5,24 +5,32 @@
  "stories": [
   {
    "slot": "WHY",
+   "clip": {
+    "src": "d31.mp4",
+    "cuts": [
+     [
+      0,
+      0,
+      0,
+      1080
+     ],
+     [
+      4,
+      0,
+      400,
+      820
+     ]
+    ]
+   },
    "scenes": [
     {
      "top": "RESOLUTIONS",
-     "box": "FADE",
-     "screen": {
-      "t": "vs",
-      "title": "2027",
-      "tag": "",
-      "a": [
-       "Resolution",
-       "Runs on motivation."
-      ],
-      "b": [
-       "Standard",
-       "Just what you do.",
-       "Good day or bad day."
-      ]
-     }
+     "box": "FADE"
+    },
+    {
+     "top": "STANDARDS",
+     "box": "STAY",
+     "sub": "Good day or bad day,<br>you turn up."
     }
    ],
    "end": {

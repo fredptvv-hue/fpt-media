@@ -5,39 +5,39 @@
  "stories": [
   {
    "slot": "WHY",
+   "clip": {
+    "src": "d30.mp4",
+    "cuts": [
+     [
+      1,
+      0,
+      0,
+      1080
+     ],
+     [
+      4.5,
+      90,
+      200,
+      900
+     ]
+    ],
+    "mask": [
+     735,
+     470,
+     340,
+     115
+    ],
+    "bright": 0.04
+   },
    "scenes": [
     {
      "top": "ANYONE CAN",
-     "box": "ENTER",
-     "screen": {
-      "t": "pick",
-      "title": "Pick your start line",
-      "tag": "2027",
-      "items": [
-       "Hyrox",
-       "ATHX",
-       "Hybrid comp",
-       "Your own sport"
-      ]
-     }
+     "box": "ENTER A COMP"
     },
     {
      "top": "NOT EVERYONE",
      "box": "PREPARES",
-     "screen": {
-      "t": "vs",
-      "title": "Race day",
-      "tag": "",
-      "a": [
-       "Hope for the best",
-       "Blow up halfway."
-      ],
-      "b": [
-       "Prepared",
-       "Know your pace.",
-       "Finish strong."
-      ]
-     }
+     "sub": "Hyrox. ATHX. Hybrid comps.<br>Your own sport."
     }
    ],
    "end": {

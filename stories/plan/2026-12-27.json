@@ -5,25 +5,32 @@
  "stories": [
   {
    "slot": "WHY",
+   "clip": {
+    "src": "d27.mp4",
+    "cuts": [
+     [
+      3.6,
+      270,
+      330,
+      760
+     ],
+     [
+      7.6,
+      200,
+      330,
+      720
+     ]
+    ]
+   },
    "scenes": [
     {
      "top": "HEAVY ISN'T",
-     "box": "ALWAYS STRONG",
-     "screen": {
-      "t": "vs",
-      "title": "Same bar",
-      "tag": "",
-      "a": [
-       "Moving weight",
-       "Half reps.",
-       "Hoping it goes up."
-      ],
-      "b": [
-       "Owning weight",
-       "Full range.",
-       "Same rep every time."
-      ]
-     }
+     "box": "ALWAYS STRONG"
+    },
+    {
+     "top": "OWN",
+     "box": "EVERY REP",
+     "sub": "Technique first.<br>Then load."
     }
    ],
    "end": {
