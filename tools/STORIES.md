@@ -17,3 +17,4 @@ If there is no unused clip, don't fall back on an old one: use animation or ask 
 | Clip | Used in |
 | --- | --- |
 | a7eaf6a7-c8e1-435a-ac0e-27859014d8d0.mp4 (burpees, yellow top, Google Drive) | 21 Dec "Train like an athlete", 22 Dec "Athletes train" |
+| 3D barbell loading animation (tools/barbell) | 22 Dec "Everyone starts with the bar" |

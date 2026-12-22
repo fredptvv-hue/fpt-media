@@ -1,0 +1,51 @@
+<body style="margin:0;background:#000"><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import * as T from 'three'; import {RoomEnvironment} from '/node_modules/three/examples/jsm/environments/RoomEnvironment.js';
+const W=1080,H=1920,r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setSize(W,H);document.body.append(r.domElement);
+r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1.05;
+const s=new T.Scene();s.background=new T.Color(0x060606);s.fog=new T.Fog(0x060606,4.6,9.5);
+s.environment=new T.PMREMGenerator(r).fromScene(new RoomEnvironment(),.04).texture;s.environmentIntensity=.22;
+let sd=7;const R=()=>(sd=(sd*16807)%2147483647)/2147483647;
+function cv(w,h,f){const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'));const t=new T.CanvasTexture(c);t.anisotropy=8;t.colorSpace=T.SRGBColorSpace;return t}
+const ft=cv(1024,1024,g=>{g.fillStyle='#2b2b2b';g.fillRect(0,0,1024,1024);for(let i=0;i<16000;i++){const v=30+R()*70|0;g.fillStyle=`rgb(${v},${v},${v})`;g.fillRect(R()*1024,R()*1024,1+R()*2,1+R()*2)}g.strokeStyle='#0c0c0c';g.lineWidth=5;g.strokeRect(0,0,1024,1024)});
+ft.wrapS=ft.wrapT=T.RepeatWrapping;ft.repeat.set(12,12);
+const fl=new T.Mesh(new T.PlaneGeometry(18,18),new T.MeshStandardMaterial({map:ft,roughness:.82}));fl.rotation.x=-Math.PI/2;fl.receiveShadow=true;s.add(fl);
+const key=new T.SpotLight(0xffffff,85,12,.5,.75,1.7);key.position.set(1.4,4.2,2.2);key.target.position.set(.3,.1,0);key.castShadow=true;key.shadow.mapSize.set(2048,2048);key.shadow.bias=-.0004;key.shadow.radius=5;s.add(key,key.target);
+const rim=new T.SpotLight(0xffffff,70,12,.7,.8,1.7);rim.position.set(-2.4,2.2,-3);rim.target.position.set(.4,.2,0);s.add(rim,rim.target);
+const st=new T.MeshStandardMaterial({color:0xcfcfcf,metalness:1,roughness:.24}),rb=new T.MeshStandardMaterial({color:0x1b1b1b,roughness:.5});
+const B=new T.Group();s.add(B);
+const cy=(a,l,m,x)=>{const o=new T.Mesh(new T.CylinderGeometry(a,a,l,64),m);o.rotation.z=Math.PI/2;o.position.x=x;o.castShadow=o.receiveShadow=true;return o};
+B.add(cy(.0145,1.32,st,0));for(const d of[-1,1]){B.add(cy(.025,.43,st,d*.875),cy(.039,.03,st,d*.655))}
+await document.fonts.load('700 100px P');
+const face=(kg,dark)=>cv(1024,1024,g=>{const f=dark?'#1a1a1a':'#d6d6d6',i=dark?'#f2f2f2':'#0d0d0d';g.fillStyle=f;g.fillRect(0,0,1024,1024);g.strokeStyle=i;g.lineWidth=9;g.beginPath();g.arc(512,512,470,0,7);g.stroke();g.lineWidth=4;g.beginPath();g.arc(512,512,215,0,7);g.stroke();g.fillStyle=i;g.textAlign='center';g.textBaseline='middle';g.font='700 185px P';g.fillText('FPT',512,185);g.font='700 120px P';g.fillText(kg,512,842)});
+function plate(kg,dark,t){const g=new T.Group(),R0=.225,b=.012,p=[];p.push([.026,-t/2]);p.push([R0-b,-t/2]);p.push([R0,-t/2+b]);p.push([R0,t/2-b]);p.push([R0-b,t/2]);p.push([.026,t/2]);
+ const m=new T.Mesh(new T.LatheGeometry(p.map(q=>new T.Vector2(...q)),128),dark?rb:new T.MeshStandardMaterial({color:0xbdbdbd,roughness:.5}));m.castShadow=m.receiveShadow=true;g.add(m);
+ const mt=new T.MeshStandardMaterial({map:face(kg,dark),roughness:.55});
+ for(const d of[-1,1]){const c=new T.Mesh(new T.RingGeometry(.05,R0-b,128),mt);c.rotation.x=-d*Math.PI/2;c.rotation.z=Math.PI/2;c.position.y=d*(t/2+.0008);c.receiveShadow=true;g.add(c);
+ const h=new T.Mesh(new T.CylinderGeometry(.05,.05,.004,64),st);h.position.y=d*t/2;g.add(h)}
+ g.rotation.z=-Math.PI/2;const o=new T.Group();o.add(g);return o}
+const P=[['25',1,.07,.706],['20',0,.06,.772],['15',1,.05,.828]].map(([k,d,t,x])=>[-1,1].map(q=>{const o=plate(k,d,t);if(q<0)o.rotation.y=Math.PI;B.add(o);return{o,q,x}}));
+const col=[-1,1].map(q=>{const o=cy(.045,.045,st,0);B.add(o);return{o,q}});
+const N=700,dg=new T.BufferGeometry(),pp=new Float32Array(N*3),v=[];for(let i=0;i<N;i++){const a=R()*6.283,z=.25+R()*1.5;v.push([Math.cos(a)*z*.6,.15+R()*.75,Math.sin(a)*z,(R()<.5?-1:1)*(.7+R()*.17),R()])}
+dg.setAttribute('position',new T.BufferAttribute(pp,3));const dt=cv(64,64,g=>{const q=g.createRadialGradient(32,32,0,32,32,32);q.addColorStop(0,'rgba(255,255,255,1)');q.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=q;g.fillRect(0,0,64,64)});
+const dm=new T.PointsMaterial({map:dt,size:.055,transparent:true,depthWrite:false,opacity:0,color:0xdddddd});const pts=new T.Points(dg,dm);pts.frustumCulled=false;s.add(pts);
+const cam=new T.PerspectiveCamera(34,W/H,.05,30);
+const L=(a,b,k)=>a+(b-a)*k,c1=x=>Math.min(1,Math.max(0,x)),sm=x=>{x=c1(x);return x*x*(3-2*x)};
+const HIT=[2.5,5,7.5],DROP=10;
+// camera keys: t, pos, look
+const K=[[0,[2.5,.34,1.0],[.62,.42,0]],[2.0,[2.35,.5,1.45],[.66,.42,0]],[2.5,[2.0,.55,1.45],[.72,.40,0]],[4.8,[2.15,.5,1.2],[.74,.40,0]],[5.0,[1.75,.72,1.75],[.7,.40,0]],[7.3,[1.95,.62,1.5],[.74,.40,0]],[7.5,[2.35,.4,.95],[.76,.38,0]],[9.6,[2.3,.36,1.2],[.76,.38,0]],[10.0001,[4.0,.5,3.7],[.05,.62,0]],[16,[3.3,.62,3.9],[.02,.62,0]]];
+window.draw=t=>{
+ let i=0;while(i<K.length-2&&t>=K[i+1][0])i++;let a=K[i],b=K[i+1],k=(t-a[0])/(b[0]-a[0]);
+ if(i==8&&t<10)k=0; const cut=(t>=9.6&&t<9.9); if(i==7&&t>=9.6)k=0; k=(i==9||i==8)?1-(1-c1(k))**2:sm(k);
+ const p=a[1].map((x,j)=>L(x,b[1][j],k)),l=a[2].map((x,j)=>L(x,b[2][j],k));
+ let sh=0;for(const h of[...HIT,DROP,DROP+.42])if(t>=h)sh+=(h>=DROP?.03:.014)*Math.exp(-(t-h)*11);
+ cam.position.set(p[0]+sh*Math.sin(t*97),p[1]+sh*Math.sin(t*121),p[2]);cam.lookAt(l[0],l[1]+sh*Math.cos(t*113),l[2]);
+ P.forEach((pr,j)=>pr.forEach(({o,q,x})=>{const u=c1((t-(HIT[j]-.42))/.42);o.visible=u>0;let e=u*u;o.position.x=q*(L(x+1.5,x,e)+(t>HIT[j]?.008*Math.exp(-(t-HIT[j])*14)*Math.abs(Math.sin((t-HIT[j])*40)):0));o.rotation.x=(1-e)*2.2*q}));
+ col.forEach(({o,q})=>{const u=c1((t-8.1)/.35);o.visible=u>0;o.position.x=q*L(1.6,.877,1-(1-u)**3)});
+ let y=0;if(t>=9.6&&t<DROP){y=1.9*(1-((t-9.6)/.4)**2)}else if(t>=DROP&&t<DROP+.42){const u=(t-DROP)/.42;y=.2*4*u*(1-u)}else if(t>=DROP+.42&&t<DROP+.62){const u=(t-DROP-.42)/.2;y=.03*4*u*(1-u)}
+ B.position.y=.225+y;
+ const dl=t-DROP;dm.opacity=dl>0?.34*Math.exp(-dl*1.0)*c1(dl*12):0;if(dl>0)for(let n=0;n<N;n++){const d=v[n],z=(1-Math.exp(-dl*2.2));pp[n*3]=d[3]+d[0]*z;pp[n*3+1]=.02+d[1]*z*.8*(1-.12*dl);pp[n*3+2]=d[2]*z}dg.attributes.position.needsUpdate=true;
+ if(t>=9.6&&t<DROP){cam.position.set(4.0,.5,3.7);cam.lookAt(.05,.62,0)}
+ r.render(s,cam);return r.domElement.toDataURL('image/jpeg',.95)};
+window.ready=1;
+</script><style>@font-face{font-family:P;font-weight:700;src:url(/P.ttf)}</style></body>
