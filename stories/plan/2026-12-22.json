@@ -1,55 +1,11 @@
-{
- "date": "2026-12-22",
- "theme": "Christmas week doesn't have to wipe you out",
- "path": "Get in shape",
- "stories": [
-  {
-   "slot": "WHY",
-   "hook": "Christmas week is when most people quietly give up.",
-   "lines": [
-    "Diary full.",
-    "Parties every night.",
-    "Training gets pushed to January.",
-    "Then January feels like starting from scratch.",
-    "It doesn't have to."
-   ],
-   "end": null
-  },
-  {
-   "slot": "FIX",
-   "hook": "Maintenance is a win in December.",
-   "lines": [
-    "Myth: if you can't go all in, don't bother.",
-    "Truth: keeping what you've built is progress.",
-    "Two short sessions this week.",
-    "Keep your steps up.",
-    "Hold the line. Build in January."
-   ],
-   "end": null
-  },
-  {
-   "slot": "HOW",
-   "hook": "A plan that knows it's Christmas.",
-   "lines": [
-    "FPT online coaching.",
-    "Your programme, built around your actual week.",
-    "Busy week? Shorter sessions, same goal.",
-    "Weekly check ins keep you on track.",
-    "£100 a month. Everything included."
-   ],
-   "end": "consult"
-  },
-  {
-   "slot": "GOAL",
-   "hook": "Imagine finishing December stronger than you started it.",
-   "lines": [
-    "No guilt in January.",
-    "No starting from zero.",
-    "Just picking up where you left off.",
-    "That's being in shape all year.",
-    "What normally knocks you off track at Christmas?"
-   ],
-   "end": "dm"
-  }
- ]
-}
+{"date":"2026-12-22","theme":"Train like an athlete","path":"Performance","stories":[
+{"slot":"FIX","file":"stories/2026-12-22-fix-3-sessions.mp4","scenes":[
+{"top":"STOP GUESSING","box":"YOUR WEIGHTS","screen":{"t":"pick","tag":"Logbook","title":"What did you lift last week?","items":["About 80, I think","Can't remember","Whatever felt right"]}},
+{"top":"LOG EVERY","box":"SET","screen":{"t":"log","tag":"Logbook","title":"Lower strength","rows":[["Back squat","4 sets of 5","80kg"],["Romanian deadlift","3 sets of 8","70kg"],["Split squat","3 sets of 8","20kg"],["Sled push","6 rounds","100kg"]]}},
+{"top":"ADD A LITTLE","box":"EACH WEEK","screen":{"t":"bars","tag":"Example","title":"Back squat","labels":["Wk 1","Wk 2","Wk 3","Wk 4"],"vals":[80,82.5,85,87.5],"from":74,"note":"Same reps. A bit more on the bar."}}],
+"end":{"t":"tip","top":"THAT'S HOW","box":"ATHLETES TRAIN","items":["Write down every set","Add 2.5kg when it's solid","Plan an easier week"]}},
+{"slot":"GOAL","file":"stories/2026-12-22-goal-line.mp4","scenes":[
+{"top":"TRAIN FOR","box":"SOMETHING","screen":{"t":"pick","tag":"Your goal","title":"Pick your path","items":[["Get in shape","Feel good. Build strength."],["Performance","Big lifts. Bigger engine."],["Compete","Hyrox, ATHX, hybrid comps."],["Your sport","S&C built around it."]]}},
+{"top":"12 WEEKS","box":"FROM NOW","screen":{"t":"road","tag":"Roadmap","title":"Your roadmap","blocks":[["Weeks 1 to 4","Build the base"],["Weeks 5 to 8","Get strong on the big lifts"],["Weeks 9 to 12","Put it all together"]]}},
+{"top":"THE WORK","box":"SHOWS","screen":{"t":"list","tag":"Week 12","title":"The goal line","items":["Stronger on the big lifts","Fitter from start to finish","In shape because of the work","A mindset to match"]}}],
+"end":{"t":"question","top":"WHAT ARE YOU","box":"TRAINING FOR?"}}]}

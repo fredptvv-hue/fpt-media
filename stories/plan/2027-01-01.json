@@ -1,55 +1,171 @@
 {
  "date": "2027-01-01",
- "theme": "Day one done right",
+ "theme": "Session one",
  "path": "Get in shape",
  "stories": [
   {
    "slot": "WHY",
-   "hook": "Today everyone starts. Not everyone keeps going.",
-   "lines": [
-    "Happy New Year.",
-    "Gyms are full today.",
-    "Plans are huge today.",
-    "Most won't last the month.",
-    "Not because they're weak. Because they started too big."
+   "scenes": [
+    {
+     "top": "YOU DON'T NEED",
+     "box": "TO BE AN ATHLETE",
+     "screen": {
+      "t": "list",
+      "title": "You just need to",
+      "tag": "Day 1",
+      "items": [
+       "Turn up",
+       "Have a plan",
+       "Do the work"
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "line",
+    "top": "TRAIN",
+    "box": "LIKE ONE"
+   }
   },
   {
    "slot": "FIX",
-   "hook": "Start smaller than you think.",
-   "lines": [
-    "Day one isn't about proving anything.",
-    "Leave the session wanting more.",
-    "Three sets. Good form. Done.",
-    "Sore for a week means you overdid it.",
-    "Win the habit first."
+   "scenes": [
+    {
+     "top": "SESSION",
+     "box": "ONE",
+     "screen": {
+      "t": "log",
+      "title": "Full body",
+      "tag": "Example",
+      "rows": [
+       [
+        "Goblet squat",
+        "3 sets of 8",
+        "Easy"
+       ],
+       [
+        "Press ups",
+        "3 sets of 8",
+        "Easy"
+       ],
+       [
+        "Dumbbell row",
+        "3 sets of 10",
+        "Easy"
+       ],
+       [
+        "Walk or bike",
+        "10 minutes",
+        "Easy"
+       ]
+      ]
+     }
+    },
+    {
+     "top": "LEAVE SOME",
+     "box": "IN THE TANK",
+     "screen": {
+      "t": "big",
+      "title": "",
+      "tag": "How hard?",
+      "big": "7/10",
+      "still": true,
+      "sub": "You should feel like<br>you had 3 more reps"
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "tip",
+    "top": "START",
+    "box": "SMART",
+    "items": [
+     "Go lighter than you think",
+     "Stop 3 reps short",
+     "Go again in 2 days"
+    ]
+   }
   },
   {
    "slot": "HOW",
-   "hook": "This is what week one with FPT looks like.",
-   "lines": [
-    "Consultation done.",
-    "Programme built around your goal.",
-    "Demos for every exercise.",
-    "First check in at the end of the week.",
-    "Then we build."
+   "scenes": [
+    {
+     "top": "START WITH",
+     "box": "A CONVERSATION",
+     "screen": {
+      "t": "chat",
+      "title": "Your consultation",
+      "tag": "Example",
+      "msgs": [
+       [
+        "fred",
+        "What do you want to train for?"
+       ],
+       [
+        "c",
+        "I want to get strong and feel good"
+       ],
+       [
+        "fred",
+        "How many days can you train?"
+       ],
+       [
+        "c",
+        "Three"
+       ]
+      ]
+     }
+    },
+    {
+     "top": "THEN I",
+     "box": "BUILD IT",
+     "screen": {
+      "t": "list",
+      "title": "Next",
+      "tag": "FPT",
+      "items": [
+       "Your programme",
+       "Your nutrition plan",
+       "Your client app"
+      ]
+     }
+    }
    ],
-   "end": "consult"
+   "end": {
+    "t": "consult"
+   }
   },
   {
    "slot": "GOAL",
-   "hook": "In week four, you'll thank yourself for day one.",
-   "lines": [
-    "Week one: learning the lifts.",
-    "Week two: it gets easier.",
-    "Week three: you crave it.",
-    "Week four: people notice.",
-    "What's made you quit before? Be honest."
+   "scenes": [
+    {
+     "top": "12 WEEKS",
+     "box": "FROM TODAY",
+     "screen": {
+      "t": "road",
+      "title": "Starting now",
+      "tag": "1 Jan",
+      "blocks": [
+       [
+        "January",
+        "Learn the lifts"
+       ],
+       [
+        "February",
+        "Load the lifts"
+       ],
+       [
+        "March",
+        "Own the lifts"
+       ]
+      ]
+     }
+    }
    ],
-   "end": "dm"
+   "end": {
+    "t": "question",
+    "top": "WHAT ARE YOU",
+    "box": "STARTING TODAY?"
+   }
   }
  ]
 }

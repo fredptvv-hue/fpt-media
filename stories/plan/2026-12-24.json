@@ -1,55 +1,201 @@
 {
  "date": "2026-12-24",
- "theme": "Christmas Eve, no guilt",
+ "theme": "Strength is the base",
  "path": "Get in shape",
  "stories": [
   {
    "slot": "WHY",
-   "hook": "Christmas Eve guilt is real. It shouldn't be.",
-   "lines": [
-    "Mince pies.",
-    "A few drinks.",
-    "And that voice saying you've blown it.",
-    "One day never undid anyone's progress.",
-    "Guilt does more damage than food."
+   "scenes": [
+    {
+     "top": "WANT TO",
+     "box": "GET IN SHAPE?",
+     "screen": {
+      "t": "pick",
+      "title": "Where most people start",
+      "tag": "",
+      "items": [
+       "More cardio",
+       "Eat less",
+       "Sweat more"
+      ]
+     }
+    },
+    {
+     "top": "START WITH",
+     "box": "STRENGTH",
+     "screen": {
+      "t": "list",
+      "title": "What it gives you",
+      "tag": "The base",
+      "items": [
+       "Muscle to build your shape",
+       "Joints that can take the work",
+       "Power for everything else"
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "line",
+    "top": "STRENGTH",
+    "box": "COMES FIRST"
+   }
   },
   {
    "slot": "FIX",
-   "hook": "One meal doesn't matter. The pattern does.",
-   "lines": [
-    "Myth: one big day ruins everything.",
-    "Truth: progress is built over weeks, not days.",
-    "Enjoy the food.",
-    "Get a walk in.",
-    "Back to your routine on the 27th."
+   "scenes": [
+    {
+     "top": "FIVE MOVES",
+     "box": "TO OWN",
+     "screen": {
+      "t": "list",
+      "title": "The base",
+      "tag": "Strength",
+      "items": [
+       "Squat",
+       "Hinge",
+       "Push",
+       "Pull",
+       "Carry"
+      ]
+     }
+    },
+    {
+     "top": "EACH ONE",
+     "box": "EVERY WEEK",
+     "screen": {
+      "t": "log",
+      "title": "Full body",
+      "tag": "Example",
+      "rows": [
+       [
+        "Goblet squat",
+        "3 sets of 8",
+        "Squat"
+       ],
+       [
+        "Deadlift",
+        "3 sets of 5",
+        "Hinge"
+       ],
+       [
+        "Press ups",
+        "3 sets of 10",
+        "Push"
+       ],
+       [
+        "Farmer's walk",
+        "4 rounds",
+        "Carry"
+       ]
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "tip",
+    "top": "COVER",
+    "box": "THE BASICS",
+    "items": [
+     "Pick one of each",
+     "Do them every week",
+     "Add weight slowly"
+    ]
+   }
   },
   {
    "slot": "HOW",
-   "hook": "Coaching that plans for real life.",
-   "lines": [
-    "FPT isn't a diet.",
-    "Nutrition built around how you actually live.",
-    "Christmas included.",
-    "Adjusted at every weekly check in.",
-    "£100 a month. Everything included."
+   "scenes": [
+    {
+     "top": "PICK YOUR",
+     "box": "PATH",
+     "screen": {
+      "t": "pick",
+      "title": "One system",
+      "tag": "FPT",
+      "items": [
+       [
+        "Get in shape",
+        "Strength first. Shape follows."
+       ],
+       [
+        "Performance",
+        "Lift more. Move better."
+       ],
+       [
+        "Compete",
+        "Hyrox, ATHX, hybrid comps."
+       ]
+      ],
+      "on": 0
+     }
+    },
+    {
+     "top": "SAME",
+     "box": "STANDARD",
+     "screen": {
+      "t": "list",
+      "title": "Everyone gets",
+      "tag": "FPT",
+      "items": [
+       "A programme built by me",
+       "A nutrition plan",
+       "Weekly check ins",
+       "The full client app"
+      ]
+     }
+    }
    ],
-   "end": "consult"
+   "end": {
+    "t": "consult"
+   }
   },
   {
    "slot": "GOAL",
-   "hook": "A Christmas where you enjoy every bit of it.",
-   "lines": [
-    "Eat the dinner.",
-    "Enjoy the people.",
-    "No guilt after.",
-    "Because you know your plan works.",
-    "What's your favourite Christmas food?"
+   "scenes": [
+    {
+     "top": "GET STRONG.",
+     "box": "SHAPE FOLLOWS.",
+     "screen": {
+      "t": "road",
+      "title": "How it goes",
+      "tag": "Roadmap",
+      "blocks": [
+       [
+        "Learn the lifts",
+        "Move well first"
+       ],
+       [
+        "Load the lifts",
+        "Get strong"
+       ],
+       [
+        "See the change",
+        "Your body catches up"
+       ]
+      ]
+     }
+    },
+    {
+     "top": "THE WORK CHANGES",
+     "box": "YOUR MINDSET",
+     "screen": {
+      "t": "list",
+      "title": "What you notice",
+      "tag": "",
+      "items": [
+       "You trust yourself more",
+       "You turn up on hard days",
+       "You stop guessing"
+      ]
+     }
+    }
    ],
-   "end": "dm"
+   "end": {
+    "t": "question",
+    "top": "WHAT LIFT DO YOU",
+    "box": "WANT TO OWN?"
+   }
   }
  ]
 }

@@ -1,55 +1,147 @@
 {
  "date": "2026-12-31",
- "theme": "Resolutions vs systems",
- "path": "Get in shape",
+ "theme": "Standards for 2027",
+ "path": "All",
  "stories": [
   {
    "slot": "WHY",
-   "hook": "Most resolutions are dead by February. Here's why.",
-   "lines": [
-    "A big promise on the 31st.",
-    "All in on the 1st.",
-    "Burnt out by the 20th.",
-    "Gone by February.",
-    "A resolution is a wish, not a plan."
+   "scenes": [
+    {
+     "top": "RESOLUTIONS",
+     "box": "FADE",
+     "screen": {
+      "t": "vs",
+      "title": "2027",
+      "tag": "",
+      "a": [
+       "Resolution",
+       "Runs on motivation."
+      ],
+      "b": [
+       "Standard",
+       "Just what you do.",
+       "Good day or bad day."
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "line",
+    "top": "SET A",
+    "box": "STANDARD"
+   }
   },
   {
    "slot": "FIX",
-   "hook": "Don't set a resolution. Build a system.",
-   "lines": [
-    "Goals tell you where you're going.",
-    "Systems get you there.",
-    "Set your training days.",
-    "Build your meals around protein.",
-    "Small things done daily win the year."
+   "scenes": [
+    {
+     "top": "TEST",
+     "box": "YOURSELF",
+     "screen": {
+      "t": "log",
+      "title": "Starting numbers",
+      "tag": "Example",
+      "rows": [
+       [
+        "Squat",
+        "Best 5 reps",
+        "Log it"
+       ],
+       [
+        "Press ups",
+        "Max reps",
+        "Log it"
+       ],
+       [
+        "Row",
+        "2,000m",
+        "Log it"
+       ],
+       [
+        "Resting pulse",
+        "Morning",
+        "Log it"
+       ]
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "tip",
+    "top": "KNOW YOUR",
+    "box": "NUMBERS",
+    "items": [
+     "Test before you start",
+     "Write them down",
+     "Test again in 12 weeks"
+    ]
+   }
   },
   {
    "slot": "HOW",
-   "hook": "Your system, already built.",
-   "lines": [
-    "FPT is one coaching system.",
-    "Programme. Nutrition. Roadmap. Cardio. Tracker.",
-    "Built for you before you start.",
-    "Checked and adjusted every week.",
-    "£100 a month. Everything included."
+   "scenes": [
+    {
+     "top": "ONE COACH.",
+     "box": "ONE SYSTEM.",
+     "screen": {
+      "t": "list",
+      "title": "Inside FPT",
+      "tag": "2027",
+      "items": [
+       "Your programme",
+       "Your nutrition plan",
+       "Your client app",
+       "A weekly check in"
+      ]
+     }
+    },
+    {
+     "top": "ONE",
+     "box": "PRICE",
+     "screen": {
+      "t": "big",
+      "title": "",
+      "tag": "FPT",
+      "big": "£100",
+      "sub": "a month<br>3 month minimum, then rolling"
+     }
+    }
    ],
-   "end": "consult"
+   "end": {
+    "t": "consult"
+   }
   },
   {
    "slot": "GOAL",
-   "hook": "This time next year, who do you want to be?",
-   "lines": [
-    "31 December 2027.",
-    "Looking back on the year.",
-    "Stronger. Fitter. In shape.",
-    "Because you had a system.",
-    "What's your one goal for 2027?"
+   "scenes": [
+    {
+     "top": "THIS TIME",
+     "box": "NEXT YEAR",
+     "screen": {
+      "t": "bars",
+      "title": "Your main lift",
+      "tag": "Example",
+      "labels": [
+       "Jan",
+       "Apr",
+       "Aug",
+       "Dec"
+      ],
+      "vals": [
+       70,
+       85,
+       95,
+       105
+      ],
+      "note": "A year of turning up."
+     }
+    }
    ],
-   "end": "dm"
+   "end": {
+    "t": "question",
+    "top": "ONE NUMBER YOU",
+    "box": "WANT IN 2027?"
+   }
   }
  ]
 }

@@ -1,54 +1,147 @@
 {
  "date": "2026-12-25",
- "theme": "Christmas Day, kept light",
- "path": "Get in shape",
+ "theme": "Recovery is training",
+ "path": "All",
  "stories": [
   {
    "slot": "WHY",
-   "hook": "Merry Christmas. Today's not a training day.",
-   "lines": [
-    "Merry Christmas.",
-    "Today is for the people around you.",
-    "Not for counting anything.",
-    "Rest is part of the plan.",
-    "Enjoy it properly."
+   "scenes": [
+    {
+     "top": "MERRY",
+     "box": "CHRISTMAS",
+     "screen": {
+      "t": "list",
+      "title": "Today's programme",
+      "tag": "25 Dec",
+      "items": [
+       "Eat well",
+       "Rest up",
+       "Enjoy your people"
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "line",
+    "top": "ATHLETES",
+    "box": "REST TOO",
+    "sub": "Merry Christmas<br>from FPT"
+   }
   },
   {
    "slot": "FIX",
-   "hook": "The best training today? A walk.",
-   "lines": [
-    "After dinner.",
-    "Get everyone outside.",
-    "Twenty minutes.",
-    "Better digestion. Better mood.",
-    "That's today's session done."
+   "scenes": [
+    {
+     "top": "REST DAY",
+     "box": "DONE RIGHT",
+     "screen": {
+      "t": "list",
+      "title": "Recovery",
+      "tag": "25 Dec",
+      "items": [
+       "Get a good sleep",
+       "Go for an easy walk",
+       "Drink some water"
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "tip",
+    "top": "RECOVERY IS",
+    "box": "PART OF IT",
+    "items": [
+     "Train",
+     "Rest",
+     "Come back stronger"
+    ]
+   }
   },
   {
    "slot": "HOW",
-   "hook": "When you're ready, the plan is too.",
-   "lines": [
-    "No pressure today.",
-    "But when you're ready to start,",
-    "your programme, nutrition and roadmap are waiting.",
-    "One system. £100 a month. Everything included."
+   "scenes": [
+    {
+     "top": "REST IS",
+     "box": "PROGRAMMED",
+     "screen": {
+      "t": "road",
+      "title": "Your week",
+      "tag": "Example",
+      "blocks": [
+       [
+        "Monday",
+        "Strength"
+       ],
+       [
+        "Tuesday",
+        "Conditioning"
+       ],
+       [
+        "Wednesday",
+        "Rest"
+       ],
+       [
+        "Thursday",
+        "Strength"
+       ]
+      ]
+     }
+    },
+    {
+     "top": "NOTHING",
+     "box": "LEFT TO CHANCE",
+     "screen": {
+      "t": "list",
+      "title": "In your plan",
+      "tag": "FPT",
+      "items": [
+       "Hard days",
+       "Easy days",
+       "Rest days"
+      ]
+     }
+    }
    ],
-   "end": "consult"
+   "end": {
+    "t": "consult"
+   }
   },
   {
    "slot": "GOAL",
-   "hook": "Next Christmas, you'll feel different.",
-   "lines": [
-    "Christmas 2027.",
-    "Same table.",
-    "Different you.",
-    "Stronger, fitter, more confident.",
-    "How do you want to feel next Christmas?"
+   "scenes": [
+    {
+     "top": "NEXT",
+     "box": "CHRISTMAS",
+     "screen": {
+      "t": "road",
+      "title": "A year of training",
+      "tag": "2027",
+      "blocks": [
+       [
+        "Spring",
+        "Build the base"
+       ],
+       [
+        "Summer",
+        "Get strong"
+       ],
+       [
+        "Autumn",
+        "Perform"
+       ],
+       [
+        "Winter",
+        "Look back at it all"
+       ]
+      ]
+     }
+    }
    ],
-   "end": "dm"
+   "end": {
+    "t": "question",
+    "top": "WHAT WOULD YOU",
+    "box": "BUILD IN A YEAR?"
+   }
   }
  ]
 }

@@ -1,55 +1,139 @@
 {
  "date": "2027-01-03",
- "theme": "Monday starts on Sunday",
- "path": "Get in shape",
+ "theme": "Show up again",
+ "path": "Performance",
  "stories": [
   {
    "slot": "WHY",
-   "hook": "Most people spend Sunday dreading Monday.",
-   "lines": [
-    "Sunday night.",
-    "No plan for the week.",
-    "Training? Maybe.",
-    "Food? We'll see.",
-    "Hope isn't a plan."
+   "scenes": [
+    {
+     "top": "ONE SESSION",
+     "box": "WON'T DO IT",
+     "screen": {
+      "t": "bars",
+      "title": "Sessions done",
+      "tag": "Example",
+      "labels": [
+       "Wk 1",
+       "Wk 4",
+       "Wk 8",
+       "Wk 12"
+      ],
+      "vals": [
+       3,
+       12,
+       24,
+       36
+      ],
+      "from": 0,
+      "note": "Three a week adds up."
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "line",
+    "top": "STACK",
+    "box": "THE SESSIONS"
+   }
   },
   {
    "slot": "FIX",
-   "hook": "Ten minutes on Sunday saves your whole week.",
-   "lines": [
-    "Pick your training days.",
-    "Plan three go to meals.",
-    "Set a step target.",
-    "Write it down.",
-    "Monday starts on Sunday."
+   "scenes": [
+    {
+     "top": "MISSED",
+     "box": "A SESSION?",
+     "screen": {
+      "t": "pick",
+      "title": "What now?",
+      "tag": "",
+      "items": [
+       "Give up on the week",
+       "Cram two into one day",
+       "Just do the next one"
+      ],
+      "on": 2
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "tip",
+    "top": "KEEP IT",
+    "box": "MOVING",
+    "items": [
+     "Don't double up",
+     "Do the next session",
+     "Main lift comes first"
+    ]
+   }
   },
   {
    "slot": "HOW",
-   "hook": "Get in shape is just one path.",
-   "lines": [
-    "FPT has three paths.",
-    "Get in shape.",
-    "Performance.",
-    "Compete: Hyrox and ATHX.",
-    "One system. One price. Built around you."
+   "scenes": [
+    {
+     "top": "WEEKLY",
+     "box": "CHECK IN",
+     "screen": {
+      "t": "chat",
+      "title": "Check in",
+      "tag": "Example",
+      "msgs": [
+       [
+        "c",
+        "Squat felt good. Slept badly though."
+       ],
+       [
+        "fred",
+        "Good work on the squat. We'll go up 2.5kg."
+       ],
+       [
+        "fred",
+        "I've eased Thursday off so you can recover."
+       ]
+      ]
+     }
+    },
+    {
+     "top": "THE PLAN",
+     "box": "MOVES WITH YOU",
+     "screen": {
+      "t": "list",
+      "title": "Every week",
+      "tag": "FPT",
+      "items": [
+       "I look at your numbers",
+       "I listen to how you feel",
+       "I adjust the plan"
+      ]
+     }
+    }
    ],
-   "end": "consult"
+   "end": {
+    "t": "consult"
+   }
   },
   {
    "slot": "GOAL",
-   "hook": "Next Sunday, you'll already have a plan.",
-   "lines": [
-    "Week planned.",
-    "Sessions booked in.",
-    "A coach in your corner.",
-    "That's what being in shape actually feels like.",
-    "Which path is yours? Get in shape, Performance or Compete?"
+   "scenes": [
+    {
+     "top": "TRAIN LIKE",
+     "box": "AN ATHLETE",
+     "screen": {
+      "t": "list",
+      "title": "It changes",
+      "tag": "The goal line",
+      "items": [
+       "Your strength",
+       "Your body",
+       "Your mindset"
+      ]
+     }
+    }
    ],
-   "end": "dm"
+   "end": {
+    "t": "question",
+    "top": "HOW MANY DAYS",
+    "box": "WILL YOU TRAIN?"
+   }
   }
  ]
 }

@@ -1,55 +1,165 @@
 {
  "date": "2026-12-28",
- "theme": "The week nobody counts",
- "path": "Get in shape",
+ "theme": "Have a plan for 2027",
+ "path": "All",
  "stories": [
   {
    "slot": "WHY",
-   "hook": "The week nobody counts is the week that decides January.",
-   "lines": [
-    "Christmas is done.",
-    "January hasn't started.",
-    "Most people wait for the 1st.",
-    "Then start from zero with everyone else.",
-    "Waiting is a decision too."
+   "scenes": [
+    {
+     "top": "GOALS NEED",
+     "box": "A PROGRAMME",
+     "screen": {
+      "t": "vs",
+      "title": "2027",
+      "tag": "",
+      "a": [
+       "A goal",
+       "I want to get fit."
+      ],
+      "b": [
+       "A programme",
+       "What to do on Monday.",
+       "And why it's there."
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "line",
+    "top": "PLAN IT LIKE",
+    "box": "AN ATHLETE"
+   }
   },
   {
    "slot": "FIX",
-   "hook": "You don't need a fresh start. You need a first session.",
-   "lines": [
-    "Myth: start on the 1st or not at all.",
-    "Truth: your body doesn't know the date.",
-    "Two full body sessions this week.",
-    "30 minutes each.",
-    "That's your head start."
+   "scenes": [
+    {
+     "top": "TRAIN IN",
+     "box": "BLOCKS",
+     "screen": {
+      "t": "road",
+      "title": "12 weeks",
+      "tag": "Example",
+      "blocks": [
+       [
+        "Weeks 1 to 4",
+        "Build: more reps, lighter"
+       ],
+       [
+        "Weeks 5 to 8",
+        "Strength: fewer reps, heavier"
+       ],
+       [
+        "Weeks 9 to 12",
+        "Peak: test what you built"
+       ]
+      ]
+     }
+    },
+    {
+     "top": "ONE FOCUS",
+     "box": "AT A TIME",
+     "screen": {
+      "t": "pick",
+      "title": "This block",
+      "tag": "Focus",
+      "items": [
+       "Build",
+       "Strength",
+       "Peak"
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "tip",
+    "top": "PLAN YOUR",
+    "box": "FIRST BLOCK",
+    "items": [
+     "Pick one main goal",
+     "Give it 4 weeks",
+     "Test, then move on"
+    ]
+   }
   },
   {
    "slot": "HOW",
-   "hook": "One system. Built around your week, not a perfect one.",
-   "lines": [
-    "FPT online coaching.",
-    "Your programme, built around your goal, kit and week.",
-    "Video demos for every lift.",
-    "Nutrition, cardio and a daily tracker in one place.",
-    "£100 a month. Everything included."
+   "scenes": [
+    {
+     "top": "YOUR ROADMAP",
+     "box": "BUILT FOR YOU",
+     "screen": {
+      "t": "road",
+      "title": "Coaching roadmap",
+      "tag": "FPT",
+      "blocks": [
+       [
+        "Consultation",
+        "Tell me where you're at"
+       ],
+       [
+        "Your build",
+        "I write your programme"
+       ],
+       [
+        "You train",
+        "We check in every week"
+       ]
+      ]
+     }
+    },
+    {
+     "top": "4, 6 OR",
+     "box": "12 WEEKS",
+     "screen": {
+      "t": "pick",
+      "title": "Programmes",
+      "tag": "FPT",
+      "items": [
+       [
+        "4 weeks",
+        "Get moving"
+       ],
+       [
+        "6 weeks",
+        "Build momentum"
+       ],
+       [
+        "12 weeks",
+        "Full build"
+       ]
+      ]
+     }
+    }
    ],
-   "end": "consult"
+   "end": {
+    "t": "consult"
+   }
   },
   {
    "slot": "GOAL",
-   "hook": "Imagine starting January already moving.",
-   "lines": [
-    "1 January.",
-    "Everyone else is on day one.",
-    "You're on week two.",
-    "Habit already built.",
-    "What's stopping you starting this week?"
+   "scenes": [
+    {
+     "top": "END OF",
+     "box": "MARCH",
+     "screen": {
+      "t": "list",
+      "title": "12 weeks done",
+      "tag": "The goal line",
+      "items": [
+       "Numbers you can point at",
+       "A body that's changed",
+       "A plan for what's next"
+      ]
+     }
+    }
    ],
-   "end": "dm"
+   "end": {
+    "t": "question",
+    "top": "WHAT'S YOUR",
+    "box": "FIRST GOAL?"
+   }
   }
  ]
 }

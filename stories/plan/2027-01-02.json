@@ -1,55 +1,134 @@
 {
  "date": "2027-01-02",
- "theme": "Weekends undo weekdays",
- "path": "Get in shape",
+ "theme": "Move well",
+ "path": "Your sport",
  "stories": [
   {
    "slot": "WHY",
-   "hook": "Good all week. Then the weekend happens.",
-   "lines": [
-    "Monday to Friday, on it.",
-    "Saturday, plans.",
-    "Sunday, takeaway.",
-    "Monday, start again.",
-    "Sound familiar?"
+   "scenes": [
+    {
+     "top": "TIGHT ISN'T",
+     "box": "JUST TIGHT",
+     "screen": {
+      "t": "list",
+      "title": "It can cost you",
+      "tag": "Movement",
+      "items": [
+       "Depth in your squat",
+       "Power off the floor",
+       "Reach overhead"
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "line",
+    "top": "MOVE WELL",
+    "box": "LIFT WELL"
+   }
   },
   {
    "slot": "FIX",
-   "hook": "You don't need a perfect weekend. Just an anchor.",
-   "lines": [
-    "One walk.",
-    "One proper meal with protein.",
-    "One short session if you can.",
-    "That's enough to keep the week alive.",
-    "Anchor it. Don't abandon it."
+   "scenes": [
+    {
+     "top": "WARM UP",
+     "box": "LIKE AN ATHLETE",
+     "screen": {
+      "t": "road",
+      "title": "10 minutes",
+      "tag": "Warm up",
+      "blocks": [
+       [
+        "Raise",
+        "Get warm. Bike, row or skip"
+       ],
+       [
+        "Open up",
+        "Hips, ankles, upper back"
+       ],
+       [
+        "Switch on",
+        "Glutes and core"
+       ],
+       [
+        "Build",
+        "Light sets of your main lift"
+       ]
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "tip",
+    "top": "10 MINUTES",
+    "box": "BEFORE YOU LIFT",
+    "items": [
+     "Get warm",
+     "Open hips and ankles",
+     "Build up to your weight"
+    ]
+   }
   },
   {
    "slot": "HOW",
-   "hook": "Support doesn't clock off on Friday.",
-   "lines": [
-    "FPT coaching includes WhatsApp support.",
-    "Night out planned? We plan around it.",
-    "Missed a session? We adjust.",
-    "Your plan bends. It doesn't break.",
-    "£100 a month. Everything included."
+   "scenes": [
+    {
+     "top": "PLAY A",
+     "box": "SPORT?",
+     "screen": {
+      "t": "pick",
+      "title": "S&C for your sport",
+      "tag": "Your sport",
+      "items": [
+       "Football",
+       "Rugby",
+       "Running",
+       "Something else"
+      ]
+     }
+    },
+    {
+     "top": "S&C BUILT",
+     "box": "AROUND IT",
+     "screen": {
+      "t": "list",
+      "title": "Your programme",
+      "tag": "FPT",
+      "items": [
+       "Strength you can use",
+       "Speed and power",
+       "Fits around your matches"
+      ]
+     }
+    }
    ],
-   "end": "consult"
+   "end": {
+    "t": "consult"
+   }
   },
   {
    "slot": "GOAL",
-   "hook": "A life where one weekend doesn't cost you a week.",
-   "lines": [
-    "Enjoy the weekend.",
-    "Back on it Monday.",
-    "No starting over.",
-    "Just carrying on.",
-    "What's your hardest day to stay on track?"
+   "scenes": [
+    {
+     "top": "FASTER.",
+     "box": "STRONGER.",
+     "screen": {
+      "t": "list",
+      "title": "On the pitch",
+      "tag": "The goal line",
+      "items": [
+       "First to the ball",
+       "Hard to push over",
+       "Still going late on"
+      ]
+     }
+    }
    ],
-   "end": "dm"
+   "end": {
+    "t": "question",
+    "top": "WHAT SPORT",
+    "box": "DO YOU PLAY?"
+   }
   }
  ]
 }

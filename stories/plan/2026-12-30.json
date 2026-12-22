@@ -1,55 +1,169 @@
 {
  "date": "2026-12-30",
- "theme": "The scale isn't the scoreboard",
- "path": "Get in shape",
+ "theme": "Got a start line?",
+ "path": "Compete",
  "stories": [
   {
    "slot": "WHY",
-   "hook": "You've been judging your progress on the wrong number.",
-   "lines": [
-    "Weigh in on Monday.",
-    "Up a bit.",
-    "Mood gone. Week gone.",
-    "One number running your whole week.",
-    "That's not how bodies change."
+   "scenes": [
+    {
+     "top": "ANYONE CAN",
+     "box": "ENTER",
+     "screen": {
+      "t": "pick",
+      "title": "Pick your start line",
+      "tag": "2027",
+      "items": [
+       "Hyrox",
+       "ATHX",
+       "Hybrid comp",
+       "Your own sport"
+      ]
+     }
+    },
+    {
+     "top": "NOT EVERYONE",
+     "box": "PREPARES",
+     "screen": {
+      "t": "vs",
+      "title": "Race day",
+      "tag": "",
+      "a": [
+       "Hope for the best",
+       "Blow up halfway."
+      ],
+      "b": [
+       "Prepared",
+       "Know your pace.",
+       "Finish strong."
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "line",
+    "top": "TRAIN FOR",
+    "box": "YOUR START LINE"
+   }
   },
   {
    "slot": "FIX",
-   "hook": "Strength is the progress marker nobody tracks.",
-   "lines": [
-    "Myth: if the scale goes down, it's working.",
-    "Truth: stronger lifts mean you're changing.",
-    "Track your main lifts every week.",
-    "Add a rep or a little weight.",
-    "The body follows the strength."
+   "scenes": [
+    {
+     "top": "RUN ON",
+     "box": "TIRED LEGS",
+     "screen": {
+      "t": "log",
+      "title": "Hybrid session",
+      "tag": "Example",
+      "rows": [
+       [
+        "Run",
+        "800m",
+        "Steady"
+       ],
+       [
+        "Sled push",
+        "25m",
+        "Heavy"
+       ],
+       [
+        "Run",
+        "800m",
+        "Steady"
+       ],
+       [
+        "Lunges",
+        "20 reps",
+        "Loaded"
+       ]
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "tip",
+    "top": "RACE READY",
+    "box": "LEGS",
+    "items": [
+     "Run after you lift",
+     "Hold your pace",
+     "Do it once a week"
+    ]
+   }
   },
   {
    "slot": "HOW",
-   "hook": "Everything tracked. Nothing guessed.",
-   "lines": [
-    "Inside the FPT coaching system.",
-    "A daily tracker for steps, sleep and food.",
-    "Your lifts logged session by session.",
-    "A roadmap so you know what's next.",
-    "Form checks on your videos."
+   "scenes": [
+    {
+     "top": "PREP WITH",
+     "box": "A COACH",
+     "screen": {
+      "t": "road",
+      "title": "Comp prep",
+      "tag": "FPT",
+      "blocks": [
+       [
+        "Base",
+        "Strength and easy miles"
+       ],
+       [
+        "Build",
+        "Heavier and faster"
+       ],
+       [
+        "Sharpen",
+        "Race pace practice"
+       ],
+       [
+        "Taper",
+        "Turn up fresh"
+       ]
+      ]
+     }
+    },
+    {
+     "top": "I COMPETE",
+     "box": "TOO",
+     "screen": {
+      "t": "list",
+      "title": "So your prep covers",
+      "tag": "Compete",
+      "items": [
+       "The lifts",
+       "The engine",
+       "The pacing"
+      ]
+     }
+    }
    ],
-   "end": "consult"
+   "end": {
+    "t": "consult"
+   }
   },
   {
    "slot": "GOAL",
-   "hook": "Picture your clothes fitting differently, whatever the scale says.",
-   "lines": [
-    "Same scale.",
-    "Different body.",
-    "Lifting more than you ever have.",
-    "Feeling it before you see it.",
-    "What would you love to lift this year?"
+   "scenes": [
+    {
+     "top": "CROSS",
+     "box": "THE LINE",
+     "screen": {
+      "t": "list",
+      "title": "Race day",
+      "tag": "The goal line",
+      "items": [
+       "You did the work",
+       "You held the pace",
+       "You finished strong"
+      ]
+     }
+    }
    ],
-   "end": "dm"
+   "end": {
+    "t": "question",
+    "top": "GOT A COMP",
+    "box": "IN MIND?"
+   }
   }
  ]
 }

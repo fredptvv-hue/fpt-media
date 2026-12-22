@@ -1,55 +1,157 @@
 {
  "date": "2026-12-27",
- "theme": "Don't wait for the 1st",
- "path": "Get in shape",
+ "theme": "Technique before load",
+ "path": "Performance",
  "stories": [
   {
    "slot": "WHY",
-   "hook": "The countdown to January has started.",
-   "lines": [
-    "Christmas is done.",
-    "Everyone's planning a \"new me\".",
-    "Starting next Monday. Maybe.",
-    "You don't have to wait.",
-    "Tomorrow works just as well."
+   "scenes": [
+    {
+     "top": "HEAVY ISN'T",
+     "box": "ALWAYS STRONG",
+     "screen": {
+      "t": "vs",
+      "title": "Same bar",
+      "tag": "",
+      "a": [
+       "Moving weight",
+       "Half reps.",
+       "Hoping it goes up."
+      ],
+      "b": [
+       "Owning weight",
+       "Full range.",
+       "Same rep every time."
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "line",
+    "top": "OWN THE LIFT",
+    "box": "THEN LOAD IT"
+   }
   },
   {
    "slot": "FIX",
-   "hook": "Set a goal for the next five weeks, not the whole year.",
-   "lines": [
-    "A year is too far away to feel.",
-    "Five weeks is close enough to chase.",
-    "Pick one thing to improve.",
-    "Train for it three times a week.",
-    "Check in with yourself every Sunday."
+   "scenes": [
+    {
+     "top": "FIX YOUR",
+     "box": "SQUAT",
+     "screen": {
+      "t": "list",
+      "title": "Check these",
+      "tag": "Form check",
+      "items": [
+       "Feet planted",
+       "Brace before you move",
+       "Knees follow toes",
+       "Drive up hard"
+      ]
+     }
+    },
+    {
+     "top": "FILM",
+     "box": "ONE SET",
+     "screen": {
+      "t": "list",
+      "title": "Then watch it back",
+      "tag": "Form check",
+      "items": [
+       "Camera side on",
+       "Hip height",
+       "Whole body in frame"
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "tip",
+    "top": "BETTER REPS",
+    "box": "BIGGER LIFTS",
+    "items": [
+     "Brace first",
+     "Control the way down",
+     "Film your top set"
+    ]
+   }
   },
   {
    "slot": "HOW",
-   "hook": "Start before everyone else does.",
-   "lines": [
-    "FPT consultations are open.",
-    "Fill yours in online today.",
-    "Your plan built and ready.",
-    "Train from Monday, not the 1st.",
-    "£100 a month. Everything included."
+   "scenes": [
+    {
+     "top": "SEND ME",
+     "box": "YOUR LIFTS",
+     "screen": {
+      "t": "chat",
+      "title": "Form check",
+      "tag": "Example",
+      "msgs": [
+       [
+        "c",
+        "Here's my top set of squats"
+       ],
+       [
+        "fred",
+        "Good depth. You're losing your brace at the bottom."
+       ],
+       [
+        "fred",
+        "Big breath before each rep. Same weight next week."
+       ]
+      ]
+     }
+    },
+    {
+     "top": "COACHED",
+     "box": "NOT LEFT TO IT",
+     "screen": {
+      "t": "list",
+      "title": "You get",
+      "tag": "FPT",
+      "items": [
+       "Form checks on your videos",
+       "Video demos for your lifts",
+       "Feedback every week"
+      ]
+     }
+    }
    ],
-   "end": "consult"
+   "end": {
+    "t": "consult"
+   }
   },
   {
    "slot": "GOAL",
-   "hook": "Be a week ahead when January arrives.",
-   "lines": [
-    "Monday: first session.",
-    "Friday: three done.",
-    "1 January: already moving.",
-    "Everyone else is just starting.",
-    "Waiting for January or starting tomorrow?"
+   "scenes": [
+    {
+     "top": "EVERY REP",
+     "box": "LOOKS THE SAME",
+     "screen": {
+      "t": "bars",
+      "title": "Same technique, more load",
+      "tag": "Example",
+      "labels": [
+       "Now",
+       "Wk 4",
+       "Wk 8",
+       "Wk 12"
+      ],
+      "vals": [
+       60,
+       67.5,
+       75,
+       82.5
+      ],
+      "note": "Built rep by rep."
+     }
+    }
    ],
-   "end": "dm"
+   "end": {
+    "t": "question",
+    "top": "WHICH LIFT",
+    "box": "NEEDS WORK?"
+   }
   }
  ]
 }

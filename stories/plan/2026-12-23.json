@@ -1,55 +1,226 @@
 {
  "date": "2026-12-23",
- "theme": "The 20 minute session",
- "path": "Get in shape",
+ "theme": "Workouts vs training",
+ "path": "Performance",
  "stories": [
   {
    "slot": "WHY",
-   "hook": "\"I've got no time\" is the most honest thing people say in December.",
-   "lines": [
-    "Wrapping. Travelling. Hosting.",
-    "An hour in the gym? Not happening.",
-    "So nothing happens.",
-    "All or nothing usually ends up as nothing.",
-    "There's a middle ground."
+   "scenes": [
+    {
+     "top": "RANDOM",
+     "box": "WORKOUTS",
+     "screen": {
+      "t": "list",
+      "title": "This week",
+      "tag": "No plan",
+      "items": [
+       "Whatever's free",
+       "A bit of everything",
+       "Something off Instagram"
+      ]
+     }
+    },
+    {
+     "top": "ATHLETES",
+     "box": "DON'T DO RANDOM",
+     "screen": {
+      "t": "vs",
+      "title": "The difference",
+      "tag": "",
+      "a": [
+       "Working out",
+       "Tired today.",
+       "Same place next month."
+      ],
+      "b": [
+       "Training",
+       "Every session has a job.",
+       "It all builds to something."
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "line",
+    "top": "TRAIN WITH",
+    "box": "A REASON"
+   }
   },
   {
    "slot": "FIX",
-   "hook": "Twenty minutes is enough to keep your fitness.",
-   "lines": [
-    "Pick three moves.",
-    "A squat, a push, a pull.",
-    "40 seconds work, 20 seconds rest.",
-    "Four rounds.",
-    "Done before the kettle's gone cold."
+   "scenes": [
+    {
+     "top": "BUILD A SESSION",
+     "box": "LIKE AN ATHLETE",
+     "screen": {
+      "t": "road",
+      "title": "Session order",
+      "tag": "Strength day",
+      "blocks": [
+       [
+        "Power",
+        "Jumps or throws while you're fresh"
+       ],
+       [
+        "Strength",
+        "Your main lift of the day"
+       ],
+       [
+        "Accessories",
+        "Build the weak spots"
+       ],
+       [
+        "Conditioning",
+        "Finish with the engine"
+       ]
+      ]
+     }
+    },
+    {
+     "top": "BIG LIFT",
+     "box": "FIRST",
+     "screen": {
+      "t": "log",
+      "title": "Today",
+      "tag": "Example",
+      "rows": [
+       [
+        "Box jump",
+        "4 sets of 3",
+        "Fast"
+       ],
+       [
+        "Front squat",
+        "4 sets of 5",
+        "Heavy"
+       ],
+       [
+        "Step ups",
+        "3 sets of 10",
+        "Steady"
+       ],
+       [
+        "Bike",
+        "8 rounds",
+        "Hard"
+       ]
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "tip",
+    "top": "ORDER",
+    "box": "MATTERS",
+    "items": [
+     "Power first",
+     "Strength second",
+     "Conditioning last"
+    ]
+   }
   },
   {
    "slot": "HOW",
-   "hook": "Every session demoed and built for your kit.",
-   "lines": [
-    "No gym this week? No problem.",
-    "FPT programmes are built around the kit you've got.",
-    "Video demos for every exercise.",
-    "Form checks on your clips.",
-    "One system. £100 a month."
+   "scenes": [
+    {
+     "top": "S&C BUILT",
+     "box": "AROUND YOU",
+     "screen": {
+      "t": "list",
+      "title": "What I look at",
+      "tag": "Your build",
+      "items": [
+       "Your goal",
+       "Your kit",
+       "Your training days",
+       "Your level right now"
+      ]
+     }
+    },
+    {
+     "top": "EVERY SESSION",
+     "box": "MAPPED OUT",
+     "screen": {
+      "t": "log",
+      "title": "Upper strength",
+      "tag": "Programme",
+      "rows": [
+       [
+        "Bench press",
+        "4 sets of 6",
+        "Demo"
+       ],
+       [
+        "Pull ups",
+        "4 sets of 6",
+        "Demo"
+       ],
+       [
+        "Push press",
+        "3 sets of 5",
+        "Demo"
+       ],
+       [
+        "Row intervals",
+        "6 rounds",
+        "Demo"
+       ]
+      ]
+     }
+    }
    ],
-   "end": "consult"
+   "end": {
+    "t": "consult"
+   }
   },
   {
    "slot": "GOAL",
-   "hook": "Fitness that travels with you.",
-   "lines": [
-    "At home. Away. On holiday.",
-    "Your plan comes with you.",
-    "No excuses needed.",
-    "Just twenty minutes.",
-    "Where will you be training over Christmas?"
+   "scenes": [
+    {
+     "top": "STRONG",
+     "box": "AND FIT",
+     "screen": {
+      "t": "vs",
+      "title": "You don't have to pick",
+      "tag": "",
+      "a": [
+       "The old way",
+       "Strong or fit.",
+       "Pick one."
+      ],
+      "b": [
+       "Train like an athlete",
+       "Lift heavy.",
+       "Keep moving."
+      ]
+     }
+    },
+    {
+     "top": "BUILD",
+     "box": "BOTH",
+     "screen": {
+      "t": "bars",
+      "title": "Strength and engine",
+      "tag": "Example",
+      "labels": [
+       "Block 1",
+       "Block 2",
+       "Block 3"
+      ],
+      "vals": [
+       60,
+       75,
+       90
+      ],
+      "note": "Both going up together."
+     }
+    }
    ],
-   "end": "dm"
+   "end": {
+    "t": "question",
+    "top": "WHICH ONE",
+    "box": "DO YOU NEED?"
+   }
   }
  ]
 }

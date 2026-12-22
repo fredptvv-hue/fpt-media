@@ -1,55 +1,130 @@
 {
  "date": "2026-12-29",
- "theme": "Busy isn't the problem",
+ "theme": "Eat like you train",
  "path": "Get in shape",
  "stories": [
   {
    "slot": "WHY",
-   "hook": "You're not lazy. You're running with no plan.",
-   "lines": [
-    "Work. Life. Everyone else first.",
-    "Training gets whatever time is left.",
-    "There's never any left.",
-    "It's not motivation you're missing.",
-    "It's structure."
+   "scenes": [
+    {
+     "top": "TRAINING HARD",
+     "box": "EATING LIGHT?",
+     "screen": {
+      "t": "list",
+      "title": "What happens",
+      "tag": "",
+      "items": [
+       "Sessions feel flat",
+       "Lifts stop moving",
+       "You recover slower"
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "line",
+    "top": "FUEL",
+    "box": "THE WORK"
+   }
   },
   {
    "slot": "FIX",
-   "hook": "Three sessions a week beats five you never do.",
-   "lines": [
-    "Most plans fall apart by day four.",
-    "Because they're built for someone with free time.",
-    "Pick three days you can actually protect.",
-    "Put them in the calendar like a meeting.",
-    "Consistency beats volume. Every time."
+   "scenes": [
+    {
+     "top": "BUILD",
+     "box": "YOUR PLATE",
+     "screen": {
+      "t": "list",
+      "title": "Training day plate",
+      "tag": "Nutrition",
+      "items": [
+       [
+        "Protein",
+        "To repair and build"
+       ],
+       [
+        "Carbs",
+        "To fuel the session"
+       ],
+       [
+        "Veg and fruit",
+        "To keep you well"
+       ]
+      ]
+     }
+    }
    ],
-   "end": null
+   "end": {
+    "t": "tip",
+    "top": "SIMPLE",
+    "box": "FUEL",
+    "items": [
+     "Protein every meal",
+     "Carbs around training",
+     "Drink enough water"
+    ]
+   }
   },
   {
    "slot": "HOW",
-   "hook": "I plan it. You turn up.",
-   "lines": [
-    "How FPT works.",
-    "You tell me your week.",
-    "I build the sessions around it.",
-    "Weekly check ins with written feedback.",
-    "WhatsApp support when life gets in the way."
+   "scenes": [
+    {
+     "top": "NUTRITION",
+     "box": "MADE FOR YOU",
+     "screen": {
+      "t": "list",
+      "title": "Nutrition plan",
+      "tag": "FPT",
+      "items": [
+       "Built around your goal",
+       "Food you actually like",
+       "Adjusted as you change"
+      ]
+     }
+    },
+    {
+     "top": "ONE PLACE",
+     "box": "FOR IT ALL",
+     "screen": {
+      "t": "list",
+      "title": "Client app",
+      "tag": "FPT",
+      "items": [
+       "Training",
+       "Nutrition",
+       "Cardio",
+       "Daily tracker"
+      ]
+     }
+    }
    ],
-   "end": "consult"
+   "end": {
+    "t": "consult"
+   }
   },
   {
    "slot": "GOAL",
-   "hook": "Training that fits your life, not the other way round.",
-   "lines": [
-    "Three sessions booked in.",
-    "Three sessions done.",
-    "No guilt. No guessing.",
-    "Just progress you can see.",
-    "How many days a week could you really train?"
+   "scenes": [
+    {
+     "top": "MORE IN",
+     "box": "THE TANK",
+     "screen": {
+      "t": "list",
+      "title": "When you fuel right",
+      "tag": "The goal line",
+      "items": [
+       "Better sessions",
+       "Better recovery",
+       "Better results"
+      ]
+     }
+    }
    ],
-   "end": "dm"
+   "end": {
+    "t": "question",
+    "top": "WHAT DO YOU EAT",
+    "box": "BEFORE TRAINING?"
+   }
   }
  ]
 }

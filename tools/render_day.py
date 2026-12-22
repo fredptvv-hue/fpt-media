@@ -1,20 +1,20 @@
 #!/usr/bin/env python3
-"""Render all four Stories for one day from stories/plan/<date>.json.
-Usage: python3 tools/render_day.py 2026-12-23
-Writes stories/daily/<date>/{why,fix,how,goal}.mp4 and a contact sheet per Story in /tmp/fpt_sheets."""
-import json, os, subprocess, sys
-here = os.path.dirname(os.path.abspath(__file__)); root = os.path.dirname(here)
-sys.path.insert(0, here)
-from render_story import render
-date = sys.argv[1]
-plan = json.load(open(os.path.join(root, "stories", "plan", f"{date}.json")))
-outdir = os.path.join(root, "stories", "daily", date); os.makedirs(outdir, exist_ok=True)
-sheets = "/tmp/fpt_sheets"; os.makedirs(sheets, exist_ok=True)
+"""Render a day's Stories in the phone style from stories/plan/<date>.json.
+Usage: python3 tools/render_day.py 2026-12-23 [preview]
+Writes stories/daily/<date>/{why,fix,how,goal}.mp4 (or the Story's own "file"), and a sheet per Story in /tmp/fpt_sheets.
+"preview" makes only the sheets, in seconds. Look at every sheet before posting."""
+import json, os, re, subprocess, sys, tempfile, glob
+here=os.path.dirname(os.path.abspath(__file__)); root=os.path.dirname(here); date=sys.argv[1]; prev='preview' in sys.argv
+plan=json.load(open(f"{root}/stories/plan/{date}.json")); js=f"{here}/phone/render.js"; sh="/tmp/fpt_sheets"; os.makedirs(sh,exist_ok=True)
 for s in plan["stories"]:
-    name = s["slot"].lower()
-    out = os.path.join(outdir, f"{name}.mp4")
-    secs = render(s, out)
-    n = int(secs * 30)
-    picks = "+".join(f"eq(n\\,{int(i*78+60)})" for i in range(len(s["lines"]) + (1 if s.get("end") == "consult" else 0)) if int(i*78+60) < n)
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", out, "-vf", f"select='{picks}',scale=270:-1,tile=6x1", "-frames:v", "1", "-vsync", "0", os.path.join(sheets, f"{date}-{name}.png")], check=True)
-    print(out, f"{secs:.1f}s", f"{os.path.getsize(out)/1e6:.1f} MB")
+    n=s["slot"].lower(); txt=json.dumps({k:v for k,v in s.items() if k!="file"},ensure_ascii=False)
+    if re.search(r"[\u2013\u2014]| - |\bno fluff\b",txt,re.I): sys.exit(f"{date} {n}: dash or banned phrase")
+    if "scenes" not in s: sys.exit(f"{date} {n}: old plain text format. Write it with scenes, see tools/STORIES.md")
+    d=tempfile.mkdtemp(); j=f"{d}/s.json"; open(j,"w").write(json.dumps(s))
+    subprocess.run(["node",js,j,f"{d}/p","x"],check=True,env={**os.environ,"PREVIEW":"1"})
+    subprocess.run(["ffmpeg","-v","error","-y","-pattern_type","glob","-i",f"{d}/p_*.png","-vf","scale=360:-1,tile=4x1","-frames:v","1",f"{sh}/{date}-{n}.png"],check=True)
+    if prev: continue
+    out=f"{root}/{s.get('file') or f'stories/daily/{date}/{n}.mp4'}"; os.makedirs(os.path.dirname(out),exist_ok=True)
+    dur=subprocess.run(["node",js,j,"x","dur"],check=True,capture_output=True,text=True).stdout.strip()
+    subprocess.run([sys.executable,f"{here}/phone/beat.py",f"{date}-{n}",dur,f"{d}/b.wav"],check=True)
+    subprocess.run(["node",js,j,out,f"{d}/b.wav"],check=True)
