@@ -39,21 +39,21 @@
       "title": "Recovery",
       "tag": "25 Dec",
       "items": [
-       "Get a good sleep",
-       "Go for an easy walk",
-       "Drink some water"
+       "Sleep 7 to 9 hours",
+       "Easy 20 minute walk",
+       "Protein at every meal"
       ]
      }
     }
    ],
    "end": {
     "t": "tip",
-    "top": "RECOVERY IS",
-    "box": "PART OF IT",
+    "top": "ADAPTATION",
+    "box": "HAPPENS AT REST",
     "items": [
-     "Train",
-     "Rest",
-     "Come back stronger"
+     "Training is the stimulus",
+     "Recovery is the growth",
+     "One day off loses nothing"
     ]
    }
   },
