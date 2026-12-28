@@ -1,0 +1,147 @@
+{
+ "date": "2027-01-07",
+ "theme": "Built by the work",
+ "path": "Get in shape",
+ "week": "The complete athlete",
+ "stories": [
+  {
+   "slot": "WHY",
+   "scenes": [
+    {
+     "top": "TRAIN FOR WHAT",
+     "box": "IT CAN DO",
+     "screen": {
+      "t": "list",
+      "title": "Athletes chase",
+      "tag": "Performance",
+      "items": [
+       "Lifting more",
+       "Running further",
+       "Moving better"
+      ]
+     }
+    },
+    {
+     "top": "THE LOOK",
+     "box": "COMES WITH IT",
+     "screen": {
+      "t": "big",
+      "title": "",
+      "tag": "Physique",
+      "big": "Built",
+      "sub": "by the work"
+     }
+    }
+   ],
+   "end": {
+    "t": "line",
+    "top": "BUILT BY",
+    "box": "THE WORK"
+   }
+  },
+  {
+   "slot": "FIX",
+   "scenes": [
+    {
+     "top": "DO LIGHT",
+     "box": "WEIGHTS TONE?",
+     "screen": {
+      "t": "vs",
+      "title": "Toning",
+      "tag": "",
+      "a": [
+       "Myth",
+       "Light weights,",
+       "high reps tone."
+      ],
+      "b": [
+       "Truth",
+       "Muscle plus less fat",
+       "is the toned look."
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "tip",
+    "top": "WANT TO",
+    "box": "LOOK TONED?",
+    "items": [
+     "Lift heavy enough to count",
+     "Add a little each week",
+     "Set your food to your goal"
+    ]
+   }
+  },
+  {
+   "slot": "HOW",
+   "scenes": [
+    {
+     "top": "ONE TRACKER",
+     "box": "EVERY DAY",
+     "screen": {
+      "t": "list",
+      "title": "Daily tracker",
+      "tag": "FPT",
+      "items": [
+       "Training done",
+       "Steps",
+       "Sleep",
+       "Protein"
+      ]
+     }
+    },
+    {
+     "top": "I SEE IT",
+     "box": "EVERY WEEK",
+     "screen": {
+      "t": "chat",
+      "title": "Check in",
+      "tag": "Example",
+      "msgs": [
+       [
+        "fred",
+        "Steps were up every day this week. Good."
+       ],
+       [
+        "fred",
+        "Protein dipped at the weekend. Let's plan Saturday."
+       ],
+       [
+        "c",
+        "Makes sense. Will do."
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "consult"
+   }
+  },
+  {
+   "slot": "GOAL",
+   "scenes": [
+    {
+     "top": "LOOK LIKE",
+     "box": "YOU TRAIN",
+     "screen": {
+      "t": "list",
+      "title": "Week 12",
+      "tag": "The goal line",
+      "items": [
+       "Stronger",
+       "Leaner",
+       "Built by the work"
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "question",
+    "top": "WHAT DO YOU",
+    "box": "WANT TO CHANGE?"
+   }
+  }
+ ]
+}

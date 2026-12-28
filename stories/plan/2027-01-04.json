@@ -1,0 +1,176 @@
+{
+ "date": "2027-01-04",
+ "theme": "Strength is a skill",
+ "path": "Performance",
+ "week": "The complete athlete",
+ "stories": [
+  {
+   "slot": "WHY",
+   "scenes": [
+    {
+     "top": "STRENGTH IS",
+     "box": "A SKILL",
+     "screen": {
+      "t": "list",
+      "title": "Athletes practise",
+      "tag": "Strength",
+      "items": [
+       "The same big lifts",
+       "Week after week",
+       "Getting better at them"
+      ]
+     }
+    },
+    {
+     "top": "PRACTISE",
+     "box": "THE LIFTS",
+     "screen": {
+      "t": "vs",
+      "title": "Sessions",
+      "tag": "",
+      "a": [
+       "Random",
+       "New moves every day.",
+       "Nothing improves."
+      ],
+      "b": [
+       "Like an athlete",
+       "Same big lifts.",
+       "Better every week."
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "line",
+    "top": "GET GOOD",
+    "box": "AT LIFTING"
+   }
+  },
+  {
+   "slot": "FIX",
+   "scenes": [
+    {
+     "top": "HOW LONG",
+     "box": "BETWEEN SETS?",
+     "screen": {
+      "t": "pick",
+      "title": "Heavy squats. You rest...",
+      "tag": "",
+      "items": [
+       "30 seconds",
+       "Till I feel like it",
+       "2 to 3 minutes"
+      ],
+      "on": 2
+     }
+    },
+    {
+     "top": "REST TO",
+     "box": "LIFT HEAVY",
+     "screen": {
+      "t": "log",
+      "title": "Rest times",
+      "tag": "Guide",
+      "rows": [
+       [
+        "Main lift",
+        "3 to 5 reps",
+        "2 to 3 min"
+       ],
+       [
+        "Accessories",
+        "8 to 12 reps",
+        "1 to 2 min"
+       ],
+       [
+        "Core",
+        "Holds",
+        "60 sec"
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "tip",
+    "top": "TIME",
+    "box": "YOUR REST",
+    "items": [
+     "Heavy sets: 2 to 3 min",
+     "Accessories: 1 to 2 min",
+     "Use a timer, not a feeling"
+    ]
+   }
+  },
+  {
+   "slot": "HOW",
+   "scenes": [
+    {
+     "top": "EVERY LIFT",
+     "box": "DEMOED",
+     "screen": {
+      "t": "list",
+      "title": "In your programme",
+      "tag": "FPT",
+      "items": [
+       "Video demo every lift",
+       "Sets and reps planned",
+       "Built around your goal"
+      ]
+     }
+    },
+    {
+     "top": "THEN I",
+     "box": "CHECK IT",
+     "screen": {
+      "t": "chat",
+      "title": "Form check",
+      "tag": "Example",
+      "msgs": [
+       [
+        "c",
+        "Top set of deadlifts. Does it look right?"
+       ],
+       [
+        "fred",
+        "Hips are rising first. Push the floor away."
+       ],
+       [
+        "fred",
+        "Same weight next week, then we add."
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "consult"
+   }
+  },
+  {
+   "slot": "GOAL",
+   "scenes": [
+    {
+     "top": "STRONG",
+     "box": "ON DEMAND",
+     "screen": {
+      "t": "list",
+      "title": "Week 12",
+      "tag": "The goal line",
+      "items": [
+       "The bar moves fast",
+       "Big lifts feel familiar",
+       "Strength you can show"
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "question",
+    "top": "WHAT'S YOUR",
+    "box": "BEST LIFT?"
+   }
+  }
+ ]
+}

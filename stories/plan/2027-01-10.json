@@ -1,0 +1,140 @@
+{
+ "date": "2027-01-10",
+ "theme": "The complete athlete",
+ "path": "All",
+ "week": "The complete athlete",
+ "stories": [
+  {
+   "slot": "WHY",
+   "scenes": [
+    {
+     "top": "THE COMPLETE",
+     "box": "ATHLETE",
+     "screen": {
+      "t": "list",
+      "title": "This week",
+      "tag": "Athlete",
+      "items": [
+       "Strength and power",
+       "Carries and muscle",
+       "Single leg",
+       "Pacing"
+      ]
+     }
+    },
+    {
+     "top": "NOT ONE THING",
+     "box": "ALL OF IT",
+     "screen": {
+      "t": "vs",
+      "title": "Which athlete?",
+      "tag": "",
+      "a": [
+       "One thing",
+       "Strong, but slow.",
+       "Fit, but weak."
+      ],
+      "b": [
+       "All of it",
+       "Strong, fast and fit.",
+       "Built by the work."
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "line",
+    "top": "BUILD",
+    "box": "ALL OF IT"
+   }
+  },
+  {
+   "slot": "FIX",
+   "scenes": [
+    {
+     "top": "SLEEP IS",
+     "box": "PART OF TRAINING",
+     "screen": {
+      "t": "list",
+      "title": "Sleep like an athlete",
+      "tag": "Recovery",
+      "items": [
+       "7 to 9 hours",
+       "Regular bedtime",
+       "Cool, dark room"
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "tip",
+    "top": "SLEEP",
+    "box": "BETTER",
+    "items": [
+     "Aim for 7 to 9 hours",
+     "Keep the same wake time",
+     "Less caffeine after lunch"
+    ]
+   }
+  },
+  {
+   "slot": "HOW",
+   "scenes": [
+    {
+     "top": "EVERYTHING",
+     "box": "INCLUDED",
+     "screen": {
+      "t": "list",
+      "title": "One system",
+      "tag": "FPT",
+      "items": [
+       "Programme and demos",
+       "Nutrition and cardio",
+       "Weekly check ins",
+       "Form checks, WhatsApp"
+      ]
+     }
+    },
+    {
+     "top": "ALL IN",
+     "box": "£100 A MONTH",
+     "screen": {
+      "t": "big",
+      "title": "",
+      "tag": "FPT",
+      "big": "£100",
+      "sub": "a month<br>3 month minimum, then rolling"
+     }
+    }
+   ],
+   "end": {
+    "t": "consult"
+   }
+  },
+  {
+   "slot": "GOAL",
+   "scenes": [
+    {
+     "top": "NO WEAK",
+     "box": "LINKS",
+     "screen": {
+      "t": "list",
+      "title": "Week 12",
+      "tag": "The goal line",
+      "items": [
+       "Strong",
+       "Fast",
+       "Fit",
+       "Built"
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "question",
+    "top": "WHAT'S YOUR",
+    "box": "WEAK LINK?"
+   }
+  }
+ ]
+}

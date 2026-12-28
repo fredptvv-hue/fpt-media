@@ -1,0 +1,161 @@
+{
+ "date": "2027-01-05",
+ "theme": "Strong is good. Fast is better.",
+ "path": "Your sport",
+ "week": "The complete athlete",
+ "stories": [
+  {
+   "slot": "WHY",
+   "scenes": [
+    {
+     "top": "STRONG IS GOOD",
+     "box": "FAST IS BETTER",
+     "screen": {
+      "t": "vs",
+      "title": "Which one?",
+      "tag": "",
+      "a": [
+       "Strong",
+       "Moves a heavy weight.",
+       ""
+      ],
+      "b": [
+       "Powerful",
+       "Moves it fast.",
+       ""
+      ]
+     }
+    },
+    {
+     "top": "ATHLETES",
+     "box": "TRAIN SPEED",
+     "screen": {
+      "t": "list",
+      "title": "Power work",
+      "tag": "Athlete",
+      "items": [
+       "Jumps",
+       "Throws",
+       "Fast lifts"
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "line",
+    "top": "MOVE IT",
+    "box": "FAST"
+   }
+  },
+  {
+   "slot": "FIX",
+   "scenes": [
+    {
+     "top": "POWER",
+     "box": "NEEDS QUALITY",
+     "screen": {
+      "t": "log",
+      "title": "Power block",
+      "tag": "Example",
+      "rows": [
+       [
+        "Box jump",
+        "4 sets of 3",
+        "Full rest"
+       ],
+       [
+        "Med ball throw",
+        "4 sets of 4",
+        "Full rest"
+       ],
+       [
+        "Trap bar jump",
+        "3 sets of 3",
+        "Light"
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "tip",
+    "top": "FAST REPS",
+    "box": "ONLY",
+    "items": [
+     "3 to 5 reps a set",
+     "Rest fully between sets",
+     "Stop when it slows"
+    ]
+   }
+  },
+  {
+   "slot": "HOW",
+   "scenes": [
+    {
+     "top": "S&C THAT FITS",
+     "box": "YOUR SEASON",
+     "screen": {
+      "t": "road",
+      "title": "Your year",
+      "tag": "Your sport",
+      "blocks": [
+       [
+        "Off season",
+        "Build strength and size"
+       ],
+       [
+        "Pre season",
+        "Turn it into power and speed"
+       ],
+       [
+        "In season",
+        "Keep it and stay fresh"
+       ]
+      ]
+     }
+    },
+    {
+     "top": "BUILT",
+     "box": "AROUND YOU",
+     "screen": {
+      "t": "list",
+      "title": "Your programme",
+      "tag": "FPT",
+      "items": [
+       "Your training nights",
+       "Your match day",
+       "Your kit"
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "consult"
+   }
+  },
+  {
+   "slot": "GOAL",
+   "scenes": [
+    {
+     "top": "EXPLOSIVE",
+     "box": "WHEN IT COUNTS",
+     "screen": {
+      "t": "list",
+      "title": "Where it shows",
+      "tag": "The goal line",
+      "items": [
+       "The first step",
+       "The jump",
+       "The tackle"
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "question",
+    "top": "WHERE DO YOU",
+    "box": "NEED POWER?"
+   }
+  }
+ ]
+}

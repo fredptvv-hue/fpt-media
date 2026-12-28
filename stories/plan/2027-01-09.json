@@ -1,0 +1,190 @@
+{
+ "date": "2027-01-09",
+ "theme": "Pace the work",
+ "path": "Compete",
+ "week": "The complete athlete",
+ "stories": [
+  {
+   "slot": "WHY",
+   "scenes": [
+    {
+     "top": "GO OUT",
+     "box": "TOO FAST?",
+     "screen": {
+      "t": "log",
+      "title": "Your 4km",
+      "tag": "Example",
+      "rows": [
+       [
+        "Km 1",
+        "Too quick",
+        "4:10"
+       ],
+       [
+        "Km 2",
+        "Holding on",
+        "4:35"
+       ],
+       [
+        "Km 3",
+        "Fading",
+        "5:05"
+       ],
+       [
+        "Km 4",
+        "Survival",
+        "5:35"
+       ]
+      ]
+     }
+    },
+    {
+     "top": "ATHLETES",
+     "box": "PACE IT",
+     "screen": {
+      "t": "log",
+      "title": "Your 4km",
+      "tag": "Example",
+      "rows": [
+       [
+        "Km 1",
+        "Controlled",
+        "4:35"
+       ],
+       [
+        "Km 2",
+        "Settled",
+        "4:35"
+       ],
+       [
+        "Km 3",
+        "Building",
+        "4:30"
+       ],
+       [
+        "Km 4",
+        "Strong finish",
+        "4:25"
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "line",
+    "top": "PACE",
+    "box": "THE WORK"
+   }
+  },
+  {
+   "slot": "FIX",
+   "scenes": [
+    {
+     "top": "PACE YOUR",
+     "box": "INTERVALS",
+     "screen": {
+      "t": "log",
+      "title": "8 x 400m",
+      "tag": "Example",
+      "rows": [
+       [
+        "Round 1",
+        "400m",
+        "1:40"
+       ],
+       [
+        "Round 4",
+        "400m",
+        "1:40"
+       ],
+       [
+        "Round 8",
+        "400m",
+        "1:40"
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "tip",
+    "top": "SAME PACE",
+    "box": "EVERY ROUND",
+    "items": [
+     "Pick a pace you can hold",
+     "Last round like the first",
+     "Easy? Go faster next week"
+    ]
+   }
+  },
+  {
+   "slot": "HOW",
+   "scenes": [
+    {
+     "top": "COMP IN",
+     "box": "12 WEEKS?",
+     "screen": {
+      "t": "road",
+      "title": "12 week prep",
+      "tag": "Compete",
+      "blocks": [
+       [
+        "Weeks 1 to 4",
+        "Strength and base engine"
+       ],
+       [
+        "Weeks 5 to 8",
+        "Race pace and stations"
+       ],
+       [
+        "Weeks 9 to 12",
+        "Sharpen, then taper"
+       ]
+      ]
+     }
+    },
+    {
+     "top": "I COACH",
+     "box": "THE PACING",
+     "screen": {
+      "t": "list",
+      "title": "Every week",
+      "tag": "FPT",
+      "items": [
+       "Your splits reviewed",
+       "Targets for next week",
+       "Your race plan"
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "consult"
+   }
+  },
+  {
+   "slot": "GOAL",
+   "scenes": [
+    {
+     "top": "STRONGEST",
+     "box": "AT THE END",
+     "screen": {
+      "t": "list",
+      "title": "The finish",
+      "tag": "The goal line",
+      "items": [
+       "Passing people late",
+       "Last km your fastest",
+       "Nothing left at the line"
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "question",
+    "top": "FAST STARTER OR",
+    "box": "STRONG FINISHER?"
+   }
+  }
+ ]
+}

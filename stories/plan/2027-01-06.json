@@ -1,0 +1,142 @@
+{
+ "date": "2027-01-06",
+ "theme": "Pick it up. Carry it.",
+ "path": "Compete",
+ "week": "The complete athlete",
+ "stories": [
+  {
+   "slot": "WHY",
+   "scenes": [
+    {
+     "top": "PICK IT UP",
+     "box": "CARRY IT",
+     "screen": {
+      "t": "list",
+      "title": "One move trains",
+      "tag": "Carries",
+      "items": [
+       "Grip",
+       "Core",
+       "Engine",
+       "Mindset"
+      ]
+     }
+    },
+    {
+     "top": "HEAVY AND",
+     "box": "STILL MOVING",
+     "screen": {
+      "t": "big",
+      "title": "",
+      "tag": "Carries",
+      "big": "40m",
+      "sub": "Heavy in both hands.<br>Stand tall. Walk."
+     }
+    }
+   ],
+   "end": {
+    "t": "line",
+    "top": "CARRY",
+    "box": "HEAVY THINGS"
+   }
+  },
+  {
+   "slot": "FIX",
+   "scenes": [
+    {
+     "top": "FARMER'S",
+     "box": "CARRY",
+     "screen": {
+      "t": "list",
+      "title": "Get it right",
+      "tag": "Technique",
+      "items": [
+       "Tall, shoulders down",
+       "Short, quick steps",
+       "Brace and breathe"
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "tip",
+    "top": "CARRY",
+    "box": "BETTER",
+    "items": [
+     "Heavy for 20 to 40m",
+     "Short, quick steps",
+     "Set it down with control"
+    ]
+   }
+  },
+  {
+   "slot": "HOW",
+   "scenes": [
+    {
+     "top": "HYROX? ATHX?",
+     "box": "HYBRID COMP?",
+     "screen": {
+      "t": "list",
+      "title": "Comp prep covers",
+      "tag": "Compete",
+      "items": [
+       "Every station",
+       "The runs between",
+       "Pacing your race"
+      ]
+     }
+    },
+    {
+     "top": "ONE SYSTEM",
+     "box": "FOR IT ALL",
+     "screen": {
+      "t": "list",
+      "title": "You get",
+      "tag": "FPT",
+      "items": [
+       "Strength and engine",
+       "Weekly check ins",
+       "WhatsApp support"
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "consult"
+   }
+  },
+  {
+   "slot": "GOAL",
+   "scenes": [
+    {
+     "top": "LAST STATION",
+     "box": "STILL STRONG",
+     "screen": {
+      "t": "bars",
+      "tag": "Example",
+      "title": "Carry distance",
+      "labels": [
+       "Wk 1",
+       "Wk 2",
+       "Wk 3",
+       "Wk 4"
+      ],
+      "vals": [
+       20,
+       30,
+       40,
+       50
+      ],
+      "from": 0,
+      "note": "Metres. Same weight, further each week."
+     }
+    }
+   ],
+   "end": {
+    "t": "question",
+    "top": "WHICH STATION",
+    "box": "DO YOU HATE?"
+   }
+  }
+ ]
+}

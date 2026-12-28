@@ -1,0 +1,148 @@
+{
+ "date": "2027-01-08",
+ "theme": "Sport happens on one leg",
+ "path": "Performance",
+ "week": "The complete athlete",
+ "stories": [
+  {
+   "slot": "WHY",
+   "scenes": [
+    {
+     "top": "SPORT HAPPENS",
+     "box": "ON ONE LEG",
+     "screen": {
+      "t": "list",
+      "title": "Every stride",
+      "tag": "Athlete",
+      "items": [
+       "Running",
+       "Changing direction",
+       "Jumping off one foot"
+      ]
+     }
+    },
+    {
+     "top": "SO TRAIN IT",
+     "box": "THAT WAY",
+     "screen": {
+      "t": "log",
+      "title": "Lower strength",
+      "tag": "Example",
+      "rows": [
+       [
+        "Split squat",
+        "3 sets of 8",
+        "Each leg"
+       ],
+       [
+        "Step up",
+        "3 sets of 8",
+        "Each leg"
+       ],
+       [
+        "Single leg RDL",
+        "3 sets of 8",
+        "Each leg"
+       ]
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "line",
+    "top": "ONE LEG",
+    "box": "AT A TIME"
+   }
+  },
+  {
+   "slot": "FIX",
+   "scenes": [
+    {
+     "top": "ONE SIDE",
+     "box": "WEAKER?",
+     "screen": {
+      "t": "pick",
+      "title": "Left and right differ. You...",
+      "tag": "",
+      "items": [
+       "Ignore it",
+       "Load up the strong side",
+       "Weak side first"
+      ],
+      "on": 2
+     }
+    }
+   ],
+   "end": {
+    "t": "tip",
+    "top": "EVEN IT",
+    "box": "OUT",
+    "items": [
+     "Start with the weaker side",
+     "Match reps on the other",
+     "Same weight both sides"
+    ]
+   }
+  },
+  {
+   "slot": "HOW",
+   "scenes": [
+    {
+     "top": "BUILT AROUND",
+     "box": "YOUR KIT",
+     "screen": {
+      "t": "pick",
+      "title": "What do you train with?",
+      "tag": "Your kit",
+      "items": [
+       "Full gym",
+       "Dumbbells at home",
+       "Bit of both"
+      ]
+     }
+    },
+    {
+     "top": "AND",
+     "box": "YOUR WEEK",
+     "screen": {
+      "t": "list",
+      "title": "Your programme",
+      "tag": "FPT",
+      "items": [
+       "Fits your days",
+       "Fits your kit",
+       "Fits your goal"
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "consult"
+   }
+  },
+  {
+   "slot": "GOAL",
+   "scenes": [
+    {
+     "top": "BALANCED",
+     "box": "AND STRONG",
+     "screen": {
+      "t": "list",
+      "title": "On one leg",
+      "tag": "The goal line",
+      "items": [
+       "Steady landings",
+       "Even on both sides",
+       "Strong in every step"
+      ]
+     }
+    }
+   ],
+   "end": {
+    "t": "question",
+    "top": "WHICH SIDE IS",
+    "box": "YOUR WEAK ONE?"
+   }
+  }
+ ]
+}
